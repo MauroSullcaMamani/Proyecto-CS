@@ -1,0 +1,120 @@
+{"step": "observe", "depth": 1, "passed": 0, "failing": 3, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 2, "op": "VAR", "desc": "v -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 2, "op": "VAR", "desc": "v -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 2, "op": "VAR", "desc": "v -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 2, "op": "VAR", "desc": "v -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 2, "op": "VAR", "desc": "v -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 2, "op": "VAR", "desc": "v -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 2, "op": "VAR", "desc": "weight_by_edge -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 2, "op": "VAR", "desc": "weight_by_edge -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 2, "op": "VAR", "desc": "weight_by_edge -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 2, "op": "VAR", "desc": "weight_by_edge -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 2, "op": "VAR", "desc": "weight_by_edge -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 2, "op": "VAR", "desc": "weight_by_edge -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 2, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 14, "line": 3, "op": "OFFBY1", "desc": "index +1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 15, "line": 3, "op": "OFFBY1", "desc": "index -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 16, "line": 3, "op": "CONST", "desc": "0 -> 1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 17, "line": 3, "op": "CONST", "desc": "0 -> -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 18, "line": 3, "op": "VAR", "desc": "weight_by_node -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 19, "line": 3, "op": "VAR", "desc": "weight_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 20, "line": 3, "op": "VAR", "desc": "weight_by_node -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 21, "line": 3, "op": "VAR", "desc": "weight_by_node -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 22, "line": 3, "op": "VAR", "desc": "weight_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 23, "line": 3, "op": "VAR", "desc": "weight_by_node -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 24, "line": 3, "op": "VAR", "desc": "source -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 25, "line": 3, "op": "VAR", "desc": "source -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 26, "line": 3, "op": "VAR", "desc": "source -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 27, "line": 3, "op": "VAR", "desc": "source -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 28, "line": 3, "op": "VAR", "desc": "source -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 29, "line": 3, "op": "VAR", "desc": "source -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 30, "line": 3, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 31, "line": 4, "op": "OFFBY1", "desc": "range arg0 +1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 32, "line": 4, "op": "OFFBY1", "desc": "range arg0 -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 33, "line": 4, "op": "CONST", "desc": "1 -> 2", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 34, "line": 4, "op": "CONST", "desc": "1 -> 0", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 35, "line": 4, "op": "ARITH", "desc": "Sub -> Add", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 36, "line": 4, "op": "ARITH", "desc": "Sub -> Mult", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 37, "line": 4, "op": "ARITH", "desc": "Sub -> FloorDiv", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 38, "line": 4, "op": "ARITH", "desc": "Sub -> Div", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 39, "line": 4, "op": "ARITH", "desc": "Sub -> Mod", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 40, "line": 4, "op": "VAR", "desc": "weight_by_node -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 41, "line": 4, "op": "VAR", "desc": "weight_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 42, "line": 4, "op": "VAR", "desc": "weight_by_node -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 43, "line": 4, "op": "VAR", "desc": "weight_by_node -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 44, "line": 4, "op": "VAR", "desc": "weight_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 45, "line": 4, "op": "VAR", "desc": "weight_by_node -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 46, "line": 4, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 47, "line": 5, "op": "VAR", "desc": "weight_by_edge -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 48, "line": 5, "op": "VAR", "desc": "weight_by_edge -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 49, "line": 5, "op": "VAR", "desc": "weight_by_edge -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 50, "line": 5, "op": "VAR", "desc": "weight_by_edge -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 51, "line": 5, "op": "VAR", "desc": "weight_by_edge -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 52, "line": 5, "op": "VAR", "desc": "weight_by_edge -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 53, "line": 5, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 54, "line": 6, "op": "OFFBY1", "desc": "index +1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 55, "line": 6, "op": "OFFBY1", "desc": "index -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 56, "line": 6, "op": "OFFBY1", "desc": "index +1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 57, "line": 6, "op": "OFFBY1", "desc": "index -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 58, "line": 6, "op": "ARITH", "desc": "Add -> Sub", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 59, "line": 6, "op": "ARITH", "desc": "Add -> Mult", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 60, "line": 6, "op": "ARITH", "desc": "Add -> FloorDiv", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 61, "line": 6, "op": "ARITH", "desc": "Add -> Div", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 62, "line": 6, "op": "ARITH", "desc": "Add -> Mod", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 63, "line": 6, "op": "ARGSWAP", "desc": "intercambiar args 0,1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 64, "line": 6, "op": "CALLSWAP", "desc": "min -> max", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 65, "line": 6, "op": "VAR", "desc": "weight_by_edge -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 66, "line": 6, "op": "VAR", "desc": "weight_by_edge -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 67, "line": 6, "op": "VAR", "desc": "weight_by_edge -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 68, "line": 6, "op": "VAR", "desc": "weight_by_edge -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 69, "line": 6, "op": "VAR", "desc": "weight_by_edge -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 70, "line": 6, "op": "VAR", "desc": "weight_by_edge -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 71, "line": 6, "op": "VAR", "desc": "u -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 72, "line": 6, "op": "VAR", "desc": "u -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 73, "line": 6, "op": "VAR", "desc": "u -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 74, "line": 6, "op": "VAR", "desc": "u -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 75, "line": 6, "op": "VAR", "desc": "u -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 76, "line": 6, "op": "VAR", "desc": "u -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 77, "line": 6, "op": "VAR", "desc": "v -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 78, "line": 6, "op": "VAR", "desc": "v -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 79, "line": 6, "op": "VAR", "desc": "v -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 80, "line": 6, "op": "VAR", "desc": "v -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 81, "line": 6, "op": "VAR", "desc": "v -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 82, "line": 6, "op": "VAR", "desc": "v -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 83, "line": 6, "op": "VAR", "desc": "weight -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 84, "line": 6, "op": "VAR", "desc": "weight -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 85, "line": 6, "op": "VAR", "desc": "weight -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 86, "line": 6, "op": "VAR", "desc": "weight -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 87, "line": 6, "op": "VAR", "desc": "weight -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 88, "line": 6, "op": "VAR", "desc": "weight -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 89, "line": 6, "op": "VAR", "desc": "weight_by_node -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 90, "line": 6, "op": "VAR", "desc": "weight_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 91, "line": 6, "op": "VAR", "desc": "weight_by_node -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 92, "line": 6, "op": "VAR", "desc": "weight_by_node -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 93, "line": 6, "op": "VAR", "desc": "weight_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 94, "line": 6, "op": "VAR", "desc": "weight_by_node -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 95, "line": 6, "op": "VAR", "desc": "v -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 96, "line": 6, "op": "VAR", "desc": "v -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 97, "line": 6, "op": "VAR", "desc": "v -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 98, "line": 6, "op": "VAR", "desc": "v -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 99, "line": 6, "op": "VAR", "desc": "v -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 100, "line": 6, "op": "VAR", "desc": "v -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 101, "line": 6, "op": "VAR", "desc": "weight_by_node -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 102, "line": 6, "op": "VAR", "desc": "weight_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 103, "line": 6, "op": "VAR", "desc": "weight_by_node -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 104, "line": 6, "op": "VAR", "desc": "weight_by_node -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 105, "line": 6, "op": "VAR", "desc": "weight_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 106, "line": 6, "op": "VAR", "desc": "weight_by_node -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 107, "line": 6, "op": "VAR", "desc": "u -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 108, "line": 6, "op": "VAR", "desc": "u -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 109, "line": 6, "op": "VAR", "desc": "u -> weight_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 110, "line": 6, "op": "VAR", "desc": "u -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 111, "line": 6, "op": "VAR", "desc": "u -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 112, "line": 6, "op": "VAR", "desc": "u -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 113, "line": 6, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 114, "line": 7, "op": "VAR", "desc": "weight_by_node -> source", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 115, "line": 7, "op": "VAR", "desc": "weight_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 116, "line": 7, "op": "VAR", "desc": "weight_by_node -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 117, "line": 7, "op": "VAR", "desc": "weight_by_node -> weight", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 118, "line": 7, "op": "VAR", "desc": "weight_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 119, "line": 7, "op": "VAR", "desc": "weight_by_node -> v", "passed": 0, "accepted": false}

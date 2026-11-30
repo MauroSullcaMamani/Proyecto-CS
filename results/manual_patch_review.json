@@ -1,0 +1,11 @@
+{
+ "nota": "Revision de los 6 parches aceptados que no son identicos a la correccion de referencia de QuixBugs.",
+ "levenshtein": "equivalente: '0 + levenshtein(...)' en vez de 'levenshtein(...)'",
+ "next_permutation": "equivalente: 'perm[j] > perm[i]' en vez de 'perm[i] < perm[j]'",
+ "quicksort": "equivalente en la salida: '<=' en lesser y '>' en greater",
+ "rpn_eval": "equivalente: invierte los argumentos dentro de op() en lugar de en la llamada",
+ "minimum_spanning_tree": "distinto de la referencia; 0 discrepancias en 5000 grafos aleatorios (prueba diferencial, semilla 1)",
+ "depth_first_search": "SOBREAJUSTE: pasa las 5 pruebas pero devuelve True para una meta inalcanzable (a->c, meta g)",
+ "estadistica": {"C3_mejor_que_C0_en": "10 de 14", "prueba_de_signos_p": 0.18, "wilcoxon_p": 0.091},
+ "tiempos_primera_pasada": {"ejecuciones_una_edicion": 3474, "segundos": 1459, "ejecuciones_total_con_profundidad_2": 5382, "segundos_profundidad_2": 198}
+}

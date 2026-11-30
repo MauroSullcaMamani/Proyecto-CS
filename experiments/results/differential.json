@@ -1,0 +1,345 @@
+{
+ "bitcount": [
+  {
+   "cid": 8,
+   "operator": "AOR",
+   "line": 5,
+   "edit": "BitXor -> BitAnd",
+   "verdict": "identico"
+  }
+ ],
+ "breadth_first_search": [
+  {
+   "cid": 30,
+   "operator": "SCR",
+   "line": 11,
+   "edit": "True -> queue",
+   "verdict": "identico"
+  }
+ ],
+ "bucketsort": [
+  {
+   "cid": 64,
+   "operator": "SVR",
+   "line": 7,
+   "edit": "arr -> counts",
+   "verdict": "identico"
+  }
+ ],
+ "depth_first_search": [
+  {
+   "cid": 46,
+   "operator": "SVR",
+   "line": 11,
+   "edit": "nextnode -> goalnode",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 13,
+    "referencia": "('ok', False)",
+    "parche": "('ok', True)"
+   }
+  }
+ ],
+ "detect_cycle": [
+  {
+   "cid": 6,
+   "operator": "SCR",
+   "line": 4,
+   "edit": "True -> hare",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 5,
+    "referencia": "('ok', False)",
+    "parche": "('ok', None)"
+   }
+  }
+ ],
+ "find_first_in_sorted": [
+  {
+   "cid": 17,
+   "operator": "ROR",
+   "line": 5,
+   "edit": "LtE -> Lt",
+   "verdict": "identico"
+  },
+  {
+   "cid": 21,
+   "operator": "ROR",
+   "line": 5,
+   "edit": "LtE -> NotEq",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 26,
+   "operator": "OBO",
+   "line": 5,
+   "edit": "expresión + 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 33,
+   "operator": "OBO",
+   "line": 5,
+   "edit": "expresión - 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "find_in_sorted": [
+  {
+   "cid": 11,
+   "operator": "OBO",
+   "line": 3,
+   "edit": "expresión + 1",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 6,
+    "referencia": "('ok', -1)",
+    "parche": "('error', 'IndexError')"
+   }
+  },
+  {
+   "cid": 18,
+   "operator": "OBO",
+   "line": 3,
+   "edit": "expresión - 1",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 6,
+    "referencia": "('ok', -1)",
+    "parche": "('error', 'IndexError')"
+   }
+  },
+  {
+   "cid": 149,
+   "operator": "OBO",
+   "line": 9,
+   "edit": "expresión + 1",
+   "verdict": "identico"
+  }
+ ],
+ "gcd": [
+  {
+   "cid": 17,
+   "operator": "ARG",
+   "line": 5,
+   "edit": "intercambia argumentos 1 y 2",
+   "verdict": "identico"
+  }
+ ],
+ "get_factors": [
+  {
+   "cid": 32,
+   "operator": "AOD",
+   "line": 6,
+   "edit": "conserva operando izquierdo",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 40,
+   "operator": "SCR",
+   "line": 6,
+   "edit": "1 -> n",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "hanoi": [
+  {
+   "cid": 137,
+   "operator": "SVR",
+   "line": 6,
+   "edit": "helper -> end",
+   "verdict": "identico"
+  }
+ ],
+ "knapsack": [
+  {
+   "cid": 166,
+   "operator": "ROR",
+   "line": 12,
+   "edit": "Lt -> LtE",
+   "verdict": "identico"
+  },
+  {
+   "cid": 178,
+   "operator": "OBO",
+   "line": 12,
+   "edit": "expresión - 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 185,
+   "operator": "OBO",
+   "line": 12,
+   "edit": "expresión + 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "levenshtein": [
+  {
+   "cid": 54,
+   "operator": "AOR",
+   "line": 6,
+   "edit": "Add -> Mult",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 59,
+   "operator": "AOD",
+   "line": 6,
+   "edit": "conserva operando derecho",
+   "verdict": "identico"
+  },
+  {
+   "cid": 61,
+   "operator": "CRP",
+   "line": 6,
+   "edit": "1 -> 0",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 65,
+   "operator": "OBO",
+   "line": 6,
+   "edit": "expresión - 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "minimum_spanning_tree": [
+  {
+   "cid": 134,
+   "operator": "SVR",
+   "line": 11,
+   "edit": "v -> u",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "next_palindrome": [
+  {
+   "cid": 239,
+   "operator": "OBO",
+   "line": 15,
+   "edit": "expresión - 1",
+   "verdict": "identico"
+  }
+ ],
+ "next_permutation": [
+  {
+   "cid": 113,
+   "operator": "NEG",
+   "line": 6,
+   "edit": "niega la condición",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 0,
+    "referencia": "('ok', [0, 0, 4, 0, 0])",
+    "parche": "('ok', [0, 0, 0, 0, 4])"
+   }
+  },
+  {
+   "cid": 116,
+   "operator": "ROR",
+   "line": 6,
+   "edit": "Lt -> Gt",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 117,
+   "operator": "ROR",
+   "line": 6,
+   "edit": "Lt -> GtE",
+   "verdict": "sobreajustado",
+   "mismatch": {
+    "caso": 0,
+    "referencia": "('ok', [0, 0, 4, 0, 0])",
+    "parche": "('ok', [0, 0, 0, 0, 4])"
+   }
+  }
+ ],
+ "pascal": [
+  {
+   "cid": 47,
+   "operator": "OBO",
+   "line": 6,
+   "edit": "expresión + 1",
+   "verdict": "identico"
+  }
+ ],
+ "quicksort": [
+  {
+   "cid": 35,
+   "operator": "ROR",
+   "line": 6,
+   "edit": "Lt -> LtE",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 45,
+   "operator": "OBO",
+   "line": 6,
+   "edit": "expresión - 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 50,
+   "operator": "OBO",
+   "line": 6,
+   "edit": "expresión + 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 70,
+   "operator": "ROR",
+   "line": 7,
+   "edit": "Gt -> GtE",
+   "verdict": "identico"
+  },
+  {
+   "cid": 77,
+   "operator": "OBO",
+   "line": 7,
+   "edit": "expresión + 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 84,
+   "operator": "OBO",
+   "line": 7,
+   "edit": "expresión - 1",
+   "verdict": "equivalente",
+   "mismatch": null
+  }
+ ],
+ "rpn_eval": [
+  {
+   "cid": 1,
+   "operator": "ARG",
+   "line": 4,
+   "edit": "intercambia argumentos 1 y 2",
+   "verdict": "equivalente",
+   "mismatch": null
+  },
+  {
+   "cid": 153,
+   "operator": "ARG",
+   "line": 20,
+   "edit": "intercambia argumentos 2 y 3",
+   "verdict": "identico"
+  }
+ ]
+}

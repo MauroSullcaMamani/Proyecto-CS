@@ -1,0 +1,20 @@
+TDAA | objetivo: python_programs/breadth_first_search.py | nivel: FAILURE | presupuesto: 200 | red aislada: sí
+[observar ] 1 pruebas fallan, 4 pasan  | primer fallo: IndexError
+[localizar] líneas sospechosas: L12 (1.00)
+[validar  ] #1   L11  SCR True -> node                       -> falla, se revierte
+[validar  ] #2   L11  SDL elimina la sentencia While         -> falla, se revierte
+[validar  ] #3   L11  NEG niega la condición                 -> falla, se revierte
+[validar  ] #4   L11  CRP True -> False                      -> falla, se revierte
+[validar  ] #5   L11  SCR True -> startnode                  -> falla, se revierte
+[validar  ] #6   L11  SCR True -> nodesseen                  -> falla, se revierte
+[validar  ] #7   L11  SCR True -> goalnode                   -> falla, se revierte
+[validar  ] #8   L11  SCR True -> queue                      -> TODAS LAS PRUEBAS PASAN
+[parche   ]
+    --- original
+    +++ reparado
+    @@ -7,3 +7,3 @@
+         nodesseen.add(startnode)
+    -    while True:
+    +    while queue:
+             node = queue.popleft()
+[resumen  ] REPARADO | validaciones: 8 | ejecuciones en sandbox: 9 | 1.8 s

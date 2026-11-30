@@ -1,0 +1,175 @@
+[
+ {
+  "bug": "bitcount",
+  "plain_fixed": true,
+  "plain_validations": 4,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 4,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L4 ARITH: BitXor -> BitAnd",
+  "seconds": 0.03
+ },
+ {
+  "bug": "bucketsort",
+  "plain_fixed": true,
+  "plain_validations": 71,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 71,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L6 VAR: arr -> counts",
+  "seconds": 0.12
+ },
+ {
+  "bug": "depth_first_search",
+  "plain_fixed": true,
+  "plain_validations": 2,
+  "plain_identical": false,
+  "oracle_fixed": false,
+  "oracle_validations": 38,
+  "oracle_calls": 1,
+  "rejected": [
+   {
+    "desc": "L10 VAR: nextnode -> goalnode",
+    "counterexample": "entrada=(N(0->[2]), N(1->[0, 2])) esperado=False obtenido=True"
+   }
+  ],
+  "oracle_patch": null,
+  "seconds": 1.44
+ },
+ {
+  "bug": "find_first_in_sorted",
+  "plain_fixed": true,
+  "plain_validations": 70,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 70,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L4 CMP: LtE -> Lt",
+  "seconds": 0.34
+ },
+ {
+  "bug": "gcd",
+  "plain_fixed": true,
+  "plain_validations": 6,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 6,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L5 ARGSWAP: intercambiar args 0,1",
+  "seconds": 0.03
+ },
+ {
+  "bug": "hanoi",
+  "plain_fixed": true,
+  "plain_validations": 64,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 64,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L6 VAR: helper -> end",
+  "seconds": 0.27
+ },
+ {
+  "bug": "knapsack",
+  "plain_fixed": true,
+  "plain_validations": 110,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 110,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L8 CMP: Lt -> LtE",
+  "seconds": 0.57
+ },
+ {
+  "bug": "levenshtein",
+  "plain_fixed": true,
+  "plain_validations": 19,
+  "plain_identical": false,
+  "oracle_fixed": true,
+  "oracle_validations": 19,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L5 CONST: 1 -> 0",
+  "seconds": 0.25
+ },
+ {
+  "bug": "minimum_spanning_tree",
+  "plain_fixed": true,
+  "plain_validations": 13,
+  "plain_identical": false,
+  "oracle_fixed": true,
+  "oracle_validations": 13,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L9 VAR: v -> u",
+  "seconds": 0.43
+ },
+ {
+  "bug": "next_permutation",
+  "plain_fixed": true,
+  "plain_validations": 78,
+  "plain_identical": false,
+  "oracle_fixed": true,
+  "oracle_validations": 78,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L5 CMP: Lt -> Gt",
+  "seconds": 0.84
+ },
+ {
+  "bug": "pascal",
+  "plain_fixed": true,
+  "plain_validations": 53,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 53,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L5 OFFBY1: range arg1 +1",
+  "seconds": 0.33
+ },
+ {
+  "bug": "quicksort",
+  "plain_fixed": true,
+  "plain_validations": 14,
+  "plain_identical": false,
+  "oracle_fixed": true,
+  "oracle_validations": 14,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L5 CMP: Lt -> LtE",
+  "seconds": 0.16
+ },
+ {
+  "bug": "rpn_eval",
+  "plain_fixed": true,
+  "plain_validations": 23,
+  "plain_identical": false,
+  "oracle_fixed": true,
+  "oracle_validations": 23,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L4 ARGSWAP: intercambiar args 0,1",
+  "seconds": 0.52
+ },
+ {
+  "bug": "sieve",
+  "plain_fixed": true,
+  "plain_validations": 14,
+  "plain_identical": true,
+  "oracle_fixed": true,
+  "oracle_validations": 14,
+  "oracle_calls": 1,
+  "rejected": [],
+  "oracle_patch": "L4 CALLSWAP: any -> all",
+  "seconds": 0.09
+ }
+]

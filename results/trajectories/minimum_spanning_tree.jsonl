@@ -1,0 +1,14 @@
+{"step": "observe", "depth": 1, "passed": 0, "failing": 3, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 9, "op": "OFFBY1", "desc": "index +1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 9, "op": "OFFBY1", "desc": "index -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 9, "op": "VAR", "desc": "group_by_node -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 9, "op": "VAR", "desc": "group_by_node -> mst_edges", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 9, "op": "VAR", "desc": "group_by_node -> edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 9, "op": "VAR", "desc": "group_by_node -> u", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 9, "op": "VAR", "desc": "group_by_node -> v", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 9, "op": "VAR", "desc": "group_by_node -> node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 9, "op": "VAR", "desc": "v -> weight_by_edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 9, "op": "VAR", "desc": "v -> group_by_node", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 9, "op": "VAR", "desc": "v -> mst_edges", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 9, "op": "VAR", "desc": "v -> edge", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 9, "op": "VAR", "desc": "v -> u", "passed": 3, "accepted": true}

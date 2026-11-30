@@ -1,0 +1,34 @@
+{
+ "levenshtein": {
+  "iguales": 140,
+  "distintos": 0
+ },
+ "sqrt": {
+  "iguales": 89,
+  "distintos": 0
+ },
+ "find_first_in_sorted": {
+  "iguales": 222,
+  "distintos": 0
+ },
+ "bitcount": {
+  "iguales": 37,
+  "distintos": 0
+ },
+ "quicksort": {
+  "iguales": 118,
+  "distintos": 0
+ },
+ "knapsack": {
+  "iguales": 320,
+  "distintos": 0
+ },
+ "mergesort": {
+  "iguales": 345,
+  "distintos": 0
+ },
+ "next_permutation": {
+  "iguales": 230,
+  "distintos": 0
+ }
+}

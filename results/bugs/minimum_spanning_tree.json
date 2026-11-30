@@ -1,0 +1,200 @@
+{
+ "bug": "minimum_spanning_tree",
+ "loc": 11,
+ "n_lines": 10,
+ "n_candidates": 162,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def minimum_spanning_tree(weight_by_edge):\n    group_by_node = {}\n    mst_edges = set()\n    for edge in sorted(weight_by_edge, key=weight_by_edge.__getitem__):\n        u, v = edge\n        if group_by_node.setdefault(u, {u}) != group_by_node.setdefault(v, {v}):\n            mst_edges.add(edge)\n            group_by_node[u].update(group_by_node[v])\n            for node in group_by_node[u]:\n                group_by_node[node].update(group_by_node[u])\n    return mst_edges\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def minimum_spanning_tree(weight_by_edge):\n    group_by_node = {}\n    mst_edges = set()\n    for edge in sorted(weight_by_edge, key=weight_by_edge.__getitem__):\n        u, v = edge\n        if group_by_node.setdefault(u, {u}) != group_by_node.setdefault(v, {v}):\n            mst_edges.add(edge)\n            group_by_node[u].update(group_by_node[v])\n            for node in group_by_node[u]:\n                group_by_node[node].update(group_by_node[u])\n    return mst_edges\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def minimum_spanning_tree(weight_by_edge):\n    group_by_node = {}\n    mst_edges = set()\n    for edge in sorted(weight_by_edge, key=weight_by_edge.__getitem__):\n        u, v = edge\n        if group_by_node.setdefault(u, {u}) != group_by_node.setdefault(v, {v}):\n            mst_edges.add(edge)\n            group_by_node[u].update(group_by_node[v])\n            for node in group_by_node[u]:\n                group_by_node[node].update(group_by_node[u])\n    return mst_edges\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 13,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 79,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 115,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 110,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 57,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 65,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 153,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 96,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 108,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 160,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 40,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 160,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 160,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 21,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 20,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 91,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 146,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 13,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 146,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 83,
+    "patch_desc": "L9 VAR: v -> u",
+    "depth": 1,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def minimum_spanning_tree(weight_by_edge):\n    group_by_node = {}\n    mst_edges = set()\n    for edge in sorted(weight_by_edge, key=weight_by_edge.__getitem__):\n        u, v = edge\n        if group_by_node.setdefault(u, {u}) != group_by_node.setdefault(v, {v}):\n            mst_edges.add(edge)\n            group_by_node[u].update(group_by_node[v])\n            for node in group_by_node[u]:\n                group_by_node[node].update(group_by_node[u])\n    return mst_edges\n"
+  }
+ },
+ "n_tests": 3,
+ "initial_failing": 3,
+ "failure_types": {
+  "RuntimeError": 3
+ },
+ "seconds_single_edit_space": 0.35,
+ "seconds_depth2": 0.1,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  10
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 9,
+  "cobertura": 9,
+  "orden_fuente": 9
+ }
+}

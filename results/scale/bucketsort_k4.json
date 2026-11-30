@@ -1,0 +1,40 @@
+{
+ "bug": "bucketsort",
+ "k": 4,
+ "loc": 53,
+ "n_candidates": 266,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 46,
+   "patch_desc": "L6 VAR: arr -> counts"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 71,
+   "patch_desc": "L6 VAR: arr -> counts"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 71,
+   "patch_desc": "L6 VAR: arr -> counts"
+  },
+  "C0": [
+   {
+    "fixed": true,
+    "validations": 169
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 3
+   }
+  ]
+ },
+ "initial_failing": 6,
+ "executions": 247,
+ "seconds": 37.7
+}

@@ -1,0 +1,40 @@
+{
+ "bug": "depth_first_search",
+ "k": 4,
+ "loc": 52,
+ "n_candidates": 256,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 3,
+   "patch_desc": "L10 VAR: nextnode -> goalnode"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 3,
+   "patch_desc": "L10 VAR: nextnode -> goalnode"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 2,
+   "patch_desc": "L10 VAR: nextnode -> goalnode"
+  },
+  "C0": [
+   {
+    "fixed": true,
+    "validations": 67
+   },
+   {
+    "fixed": true,
+    "validations": 71
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 1,
+ "executions": 226,
+ "seconds": 33.9
+}

@@ -1,0 +1,200 @@
+{
+ "bug": "bucketsort",
+ "loc": 8,
+ "n_lines": 7,
+ "n_candidates": 82,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 46,
+   "patch_desc": "L6 VAR: arr -> counts",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bucketsort(arr, k):\n    counts = [0] * k\n    for x in arr:\n        counts[x] += 1\n    sorted_arr = []\n    for i, count in enumerate(counts):\n        sorted_arr.extend([i] * count)\n    return sorted_arr\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 71,
+   "patch_desc": "L6 VAR: arr -> counts",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bucketsort(arr, k):\n    counts = [0] * k\n    for x in arr:\n        counts[x] += 1\n    sorted_arr = []\n    for i, count in enumerate(counts):\n        sorted_arr.extend([i] * count)\n    return sorted_arr\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 71,
+   "patch_desc": "L6 VAR: arr -> counts",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bucketsort(arr, k):\n    counts = [0] * k\n    for x in arr:\n        counts[x] += 1\n    sorted_arr = []\n    for i, count in enumerate(counts):\n        sorted_arr.extend([i] * count)\n    return sorted_arr\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 70,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 32,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 70,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 27,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 77,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 71,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 33,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 77,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 54,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 42,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 63,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 56,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 77,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 8,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 38,
+    "patch_desc": "L6 VAR: arr -> counts",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 71,
+   "patch_desc": "L6 VAR: arr -> counts",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bucketsort(arr, k):\n    counts = [0] * k\n    for x in arr:\n        counts[x] += 1\n    sorted_arr = []\n    for i, count in enumerate(counts):\n        sorted_arr.extend([i] * count)\n    return sorted_arr\n"
+  }
+ },
+ "n_tests": 7,
+ "initial_failing": 6,
+ "failure_types": {
+  "AssertionError": 6
+ },
+ "seconds_single_edit_space": 0.14,
+ "seconds_depth2": 0.04,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  6
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 5,
+  "cobertura": 6,
+  "orden_fuente": 5
+ }
+}

@@ -1,92 +1,193 @@
-"""Punto de entrada interno para una sola ejecución de pytest."""
+"""Proceso 'zygote': importa pytest una sola vez y hace fork por cada ejecucion.
+
+Protocolo (lineas JSON por stdin/stdout):
+  peticion : {"cwd", "tests", "target", "trace", "timeout", "max_timeouts",
+              "wall", "mem_mb", "pytest_args"}
+  respuesta: {"tests": [...], "coverage": {...}, "error": str|None}
+
+Cada peticion corre en un proceso hijo con limites de memoria y CPU, de modo
+que un parche que entra en bucle infinito o agota la memoria no afecta al agente.
+"""
 import json
-import math
 import os
+import resource
+import signal
 import sys
-from pathlib import Path
+import time
+
+import pytest  # noqa: F401  (import en caliente: es el costo que se quiere pagar una vez)
 
 
-def _apply_posix_limits(request):
-    import resource
+class TracePlugin:
+    """Plugin de pytest: resultado por prueba, excepcion y lineas ejecutadas."""
 
-    def limit(kind, requested):
-        soft, hard = resource.getrlimit(kind)
-        cap = min(value for value in (soft, hard, requested) if value != resource.RLIM_INFINITY)
-        resource.setrlimit(kind, (cap, cap))
+    def __init__(self, target, trace, max_timeouts):
+        self.target = os.path.realpath(target) if target else None
+        self.trace = trace
+        self.max_timeouts = max_timeouts
+        self.tests = []
+        self.coverage = {}
+        self.n_timeouts = 0
+        self._hits = None
 
-    limit(resource.RLIMIT_AS, request["mem_mb"] * 1024 * 1024)
-    limit(resource.RLIMIT_CPU, math.ceil(request["wall"]) + 2)
+    # -- trazado de lineas (sys.monitoring, PEP 669) -------------------------
+    HIT_CAP = 2000   # a partir de aqui la linea deja de instrumentarse: acota el costo en bucles infinitos
 
+    def _on_line(self, code, line):
+        if code.co_filename != self._target_fn:
+            return sys.monitoring.DISABLE
+        n = self._hits.get(line, 0) + 1
+        self._hits[line] = n
+        if n >= self.HIT_CAP:
+            return sys.monitoring.DISABLE
+        return None
 
-def _run_pytest(request, scratch):
-    import pytest
-
-    from .pytest_plugin import TracePlugin
-
-    with (scratch / "progress.jsonl").open("w", encoding="utf-8", newline="\n") as progress:
-        plugin = TracePlugin(request["target"], request["trace"], request["timeout"],
-                             request["max_timeouts"], progress)
-        args = [*request["tests"], "-q", "-p", "no:cacheprovider",
-                "--basetemp", str(scratch / "pytest"), *request["pytest_args"]]
-        code = pytest.main(args, plugins=[plugin])
-
-    error = None
-    status = "ok"
-    if plugin.collect_errors and code in (pytest.ExitCode.TESTS_FAILED, pytest.ExitCode.INTERRUPTED):
-        status = "collection-error"
-        error = "Falló la colección de pytest:\n" + "\n".join(plugin.collect_errors[:3])
-    elif code not in (pytest.ExitCode.OK, pytest.ExitCode.TESTS_FAILED) or not plugin.tests:
-        status = "error"
-        error = f"pytest terminó con código {int(code)} ({getattr(code, 'name', 'desconocido')})"
-        if not plugin.tests:
-            error += " sin resultados de pruebas"
-    elif code == pytest.ExitCode.TESTS_FAILED and all(
-        test["outcome"] in ("passed", "skipped") for test in plugin.tests
-    ):
-        status = "error"
-        error = "pytest indicó fallos sin registrar ninguna prueba fallida"
-
-    seen = {test["id"] for test in plugin.tests}
-    plugin.tests.extend({"id": item, "outcome": "notrun"} for item in plugin.items if item not in seen)
-    return {"tests": plugin.tests, "coverage": plugin.coverage, "status": status, "error": error}
-
-
-def main(directory):
-    from ._process import run_error
-
-    scratch = Path(directory)
-    try:
-        request = json.loads((scratch / "request.json").read_text(encoding="utf-8"))
-        if sys.version_info < (3, 12):
-            raise RuntimeError(f"TDAA requiere Python 3.12 o superior (actual: {sys.version.split()[0]})")
-        if os.name == "posix":
-            _apply_posix_limits(request)
-        # Restaura rutas de importación configuradas por el usuario después
-        # de aplicar los límites. El arranque con -E evita cargarlas antes.
-        if os.environ.get("PYTHONPATH"):
-            root = Path(__file__).resolve().parent.parent
-            paths = (str(root / entry) for entry in os.environ["PYTHONPATH"].split(os.pathsep))
-            sys.path[1:1] = paths
-        # Carga pytest antes de añadir el proyecto a sys.path.
-        from . import pytest_plugin  # noqa: F401
-
-        os.chdir(request["cwd"])
-        sys.path.insert(0, request["cwd"])
-        # -B evita escrituras. Un prefijo nuevo también impide leer bytecode
-        # obsoleto del candidato al validar parches del mismo tamaño.
-        sys.pycache_prefix = str(scratch / "pycache")
-        if "legacy_order" in request:
-            from .worker import run_order
-
-            data = run_order(request["legacy_order"], request["cwd"], scratch)
+    @pytest.hookimpl(hookwrapper=True)
+    def pytest_runtest_call(self, item):
+        if self.trace and self.target:
+            mon = sys.monitoring
+            tool = mon.COVERAGE_ID
+            self._hits = {}
+            self._target_fn = self.target
+            mon.use_tool_id(tool, "tdaa")
+            mon.register_callback(tool, mon.events.LINE, self._on_line)
+            mon.set_events(tool, mon.events.LINE)
+            mon.restart_events()
+            try:
+                yield
+            finally:
+                mon.set_events(tool, 0)
+                mon.register_callback(tool, mon.events.LINE, None)
+                mon.free_tool_id(tool)
+                self.coverage[item.nodeid] = self._hits
         else:
-            data = _run_pytest(request, scratch)
-    except BaseException:
-        import traceback
+            yield
 
-        data = run_error(traceback.format_exc(limit=8))
-    (scratch / "result.json").write_text(json.dumps(data), encoding="utf-8")
+    # -- resultado por prueba ---------------------------------------------
+    @pytest.hookimpl(hookwrapper=True)
+    def pytest_runtest_makereport(self, item, call):
+        outcome = yield
+        rep = outcome.get_result()
+        if rep.when == "setup" and rep.skipped:
+            self.tests.append({"id": item.nodeid, "outcome": "skipped"})
+            return
+        if rep.when != "call":
+            if rep.failed:
+                self.tests.append({"id": item.nodeid, "outcome": "error",
+                                   "exc_type": "SetupError",
+                                   "exc_msg": str(rep.longrepr)[:300]})
+            return
+        rec = {"id": item.nodeid, "duration": round(rep.duration, 4)}
+        if rep.passed:
+            rec["outcome"] = "passed"
+        elif rep.skipped:
+            rec["outcome"] = "skipped"
+        else:
+            ei = call.excinfo
+            msg = str(ei.value)[:300] if ei else ""
+            rec["exc_type"] = ei.typename if ei else "Unknown"
+            rec["exc_msg"] = msg
+            rec["outcome"] = "timeout" if msg.startswith("Timeout") else "failed"
+            if rec["outcome"] == "timeout":
+                rec["exc_type"] = "Timeout"
+                self.n_timeouts += 1
+            line = None
+            if ei is not None and self.target:
+                for entry in ei.traceback:
+                    try:
+                        if os.path.realpath(str(entry.path)) == self.target:
+                            line = entry.lineno + 1
+                    except Exception:
+                        pass
+            rec["exc_line"] = line
+        self.tests.append(rec)
+
+    def pytest_runtest_setup(self, item):
+        if self.max_timeouts and self.n_timeouts >= self.max_timeouts:
+            pytest.skip("tdaa: corte por exceso de timeouts")
+
+
+def _child(req, wfd):
+    try:
+        mem = int(req.get("mem_mb", 1024)) * 1024 * 1024
+        resource.setrlimit(resource.RLIMIT_AS, (mem, mem))
+        cpu = int(req.get("wall", 20)) + 2
+        resource.setrlimit(resource.RLIMIT_CPU, (cpu, cpu))
+        os.setsid()
+        os.chdir(req["cwd"])
+        sys.path.insert(0, req["cwd"])
+        sys.dont_write_bytecode = True
+        devnull = os.open(os.devnull, os.O_WRONLY)
+        os.dup2(devnull, 1)
+        os.dup2(devnull, 2)
+        plugin = TracePlugin(req.get("target"), req.get("trace", False),
+                             req.get("max_timeouts", 0))
+        args = list(req["tests"]) + ["-q", "-p", "no:cacheprovider",
+                                     "--timeout=%s" % req.get("timeout", 1.0),
+                                     "--timeout-method=signal"]
+        args += req.get("pytest_args", [])
+        code = pytest.main(args, plugins=[plugin])
+        cut = plugin.max_timeouts and plugin.n_timeouts >= plugin.max_timeouts
+        for t in plugin.tests:
+            if cut and t["outcome"] == "skipped":
+                t["outcome"] = "notrun"
+        out = {"tests": plugin.tests, "coverage": plugin.coverage,
+               "error": None if plugin.tests else "pytest termino con codigo %s sin pruebas" % int(code)}
+    except BaseException as exc:  # el hijo nunca debe propagar
+        out = {"tests": [], "coverage": {}, "error": "%s: %s" % (type(exc).__name__, exc)}
+    try:
+        os.write(wfd, json.dumps(out).encode())
+    finally:
+        os._exit(0)
+
+
+def serve():
+    for line in sys.stdin:
+        req = json.loads(line)
+        rfd, wfd = os.pipe()
+        pid = os.fork()
+        if pid == 0:
+            os.close(rfd)
+            _child(req, wfd)
+        os.close(wfd)
+        deadline = time.time() + float(req.get("wall", 20))
+        chunks = []
+        os.set_blocking(rfd, False)
+        done = False
+        killed = False
+        while not done:
+            try:
+                data = os.read(rfd, 1 << 16)
+                if data:
+                    chunks.append(data)
+                else:
+                    done = True
+            except BlockingIOError:
+                if time.time() > deadline:
+                    killed = True
+                    try:
+                        os.killpg(pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                    done = True
+                else:
+                    time.sleep(0.002)
+        os.close(rfd)
+        try:
+            os.waitpid(pid, 0)
+        except ChildProcessError:
+            pass
+        raw = b"".join(chunks)
+        if killed or not raw:
+            resp = {"tests": [], "coverage": {}, "error": "wall-timeout" if killed else "crash"}
+        else:
+            try:
+                resp = json.loads(raw)
+            except ValueError:
+                resp = {"tests": [], "coverage": {}, "error": "salida corrupta"}
+        sys.stdout.write(json.dumps(resp) + "\n")
+        sys.stdout.flush()
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    serve()

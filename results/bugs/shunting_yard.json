@@ -1,0 +1,196 @@
+{
+ "bug": "shunting_yard",
+ "loc": 13,
+ "n_lines": 11,
+ "n_candidates": 101,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": false,
+   "validations": 101,
+   "patch_desc": null,
+   "depth": 0,
+   "identical_to_reference": false,
+   "patch": null
+  },
+  "C2_cobertura": {
+   "fixed": false,
+   "validations": 101,
+   "patch_desc": null,
+   "depth": 0,
+   "identical_to_reference": false,
+   "patch": null
+  },
+  "C3_completo": {
+   "fixed": false,
+   "validations": 101,
+   "patch_desc": null,
+   "depth": 0,
+   "identical_to_reference": false,
+   "patch": null
+  },
+  "C0_ciego": [
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": false,
+    "validations": 101,
+    "patch_desc": null,
+    "depth": 0,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": false,
+   "validations": 101,
+   "patch_desc": null,
+   "depth": 0,
+   "identical_to_reference": false,
+   "patch": null
+  }
+ },
+ "n_tests": 6,
+ "initial_failing": 4,
+ "failure_types": {
+  "AssertionError": 4
+ },
+ "seconds_single_edit_space": 0.19,
+ "seconds_depth2": 0.06,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [],
+ "insert_points": [
+  11
+ ],
+ "rank": {}
+}

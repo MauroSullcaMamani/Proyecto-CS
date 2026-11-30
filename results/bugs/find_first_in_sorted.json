@@ -1,0 +1,201 @@
+{
+ "bug": "find_first_in_sorted",
+ "loc": 12,
+ "n_lines": 10,
+ "n_candidates": 152,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 73,
+   "patch_desc": "L4 CMP: LtE -> Lt",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def find_first_in_sorted(arr, x):\n    lo = 0\n    hi = len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if x == arr[mid] and (mid == 0 or x != arr[mid - 1]):\n            return mid\n        elif x <= arr[mid]:\n            hi = mid\n        else:\n            lo = mid + 1\n    return -1\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L4 CMP: LtE -> Lt",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def find_first_in_sorted(arr, x):\n    lo = 0\n    hi = len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if x == arr[mid] and (mid == 0 or x != arr[mid - 1]):\n            return mid\n        elif x <= arr[mid]:\n            hi = mid\n        else:\n            lo = mid + 1\n    return -1\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L4 CMP: LtE -> Lt",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def find_first_in_sorted(arr, x):\n    lo = 0\n    hi = len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if x == arr[mid] and (mid == 0 or x != arr[mid - 1]):\n            return mid\n        elif x <= arr[mid]:\n            hi = mid\n        else:\n            lo = mid + 1\n    return -1\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 112,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 138,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 118,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 105,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 13,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 105,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 134,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 13,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 36,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 5,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 36,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 72,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 100,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 117,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 41,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 138,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 28,
+    "patch_desc": "L4 CMP: LtE -> Lt",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L4 CMP: LtE -> Lt",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def find_first_in_sorted(arr, x):\n    lo = 0\n    hi = len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if x == arr[mid] and (mid == 0 or x != arr[mid - 1]):\n            return mid\n        elif x <= arr[mid]:\n            hi = mid\n        else:\n            lo = mid + 1\n    return -1\n"
+  }
+ },
+ "n_tests": 7,
+ "initial_failing": 3,
+ "failure_types": {
+  "IndexError": 1,
+  "Timeout": 2
+ },
+ "seconds_single_edit_space": 0.27,
+ "seconds_depth2": 0.09,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  4
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 4,
+  "cobertura": 3,
+  "orden_fuente": 3
+ }
+}

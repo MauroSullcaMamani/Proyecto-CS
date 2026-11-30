@@ -1,54 +1,94 @@
-"""Adaptador del protocolo de evidencia de TDAA, una línea JSON por orden."""
+"""Proceso de trabajo del sandbox.
+
+Se ejecuta DENTRO del entorno aislado (sin red, con límites de memoria y CPU).
+Mantiene pytest importado y, por cada orden recibida por stdin, se bifurca
+(fork): el hijo importa el programa candidato desde cero, ejecuta las pruebas
+y escribe el informe; el padre vigila el reloj y mata al hijo si se excede.
+
+Protocolo: una línea JSON por orden, una línea JSON por respuesta.
+"""
 from __future__ import annotations
 
 import json
 import os
+import signal
 import sys
 import time
 
-from ._process import run_worker
 
-
-def run_order(order, root, scratch):
+def _child(order, root, report_path):
     import pytest
 
-    from .pytest_plugin import EvidencePlugin
+    from tdaa.pytest_plugin import EvidencePlugin
 
-    started = time.monotonic()
+    # Silencia la salida de pytest: la evidencia viaja por el informe JSON.
+    devnull = os.open(os.devnull, os.O_WRONLY)
+    os.dup2(devnull, 1)
+    os.dup2(devnull, 2)
+    started = time.time()
     plugin = EvidencePlugin(
-        [os.path.join(root, target) for target in order["targets"]],
+        [os.path.join(root, t) for t in order["targets"]],
         trace=order.get("trace", False),
         test_timeout=order.get("test_timeout", 2.0),
     )
-    plugin.root = root
-    args = ["-q", "-p", "no:cacheprovider", "--no-header", "-o", "addopts=",
-            "--basetemp", str(scratch / "pytest")]
+    plugin.root = os.path.realpath(root)
+    args = ["-q", "-p", "no:cacheprovider", "--no-header", "-o", "addopts="]
     if order.get("fail_fast"):
         args.append("-x")
     args += order["test_args"]
     try:
         code = int(pytest.main(args, plugins=[plugin]))
-    except BaseException as exc:
+    except BaseException as exc:  # el candidato puede romper la sesión entera
         code = -1
         plugin.collect_errors.append({"nodeid": "<session>", "message": repr(exc)[:500]})
     data = plugin.result(started)
-    data.update(exit_code=code, status="ok")
-    return data
+    data["exit_code"] = code
+    with open(report_path, "w") as fh:
+        json.dump(data, fh)
+    os._exit(0)
 
 
 def main():
     root = os.path.realpath(sys.argv[1])
+    os.chdir(root)
+    sys.path.insert(0, root)
+    sys.dont_write_bytecode = True
+    import pytest  # noqa: F401  (se importa una vez; los hijos lo heredan)
+
+    report_path = os.path.join(root, ".tdaa_report.json")
+    out = sys.stdout
     for line in sys.stdin:
         order = json.loads(line)
-        data = run_worker({"cwd": root, "legacy_order": order,
-                           "wall": float(order.get("wall_timeout", 120.0)),
-                           "mem_mb": int(order.get("mem_mb", 1024))})
-        if data["status"] != "ok":
-            data = {"tests": [], "collect_errors": [
-                        {"nodeid": "<session>", "message": data["error"]}],
-                    "exit_code": -9, "wall": None,
-                    "status": "killed" if data["status"] == "timeout" else "crashed"}
-        print(json.dumps(data), flush=True)
+        if os.path.exists(report_path):
+            os.unlink(report_path)
+        pid = os.fork()
+        if pid == 0:
+            os.setsid()
+            _child(order, root, report_path)
+        deadline = time.time() + order.get("wall_timeout", 120.0)
+        status = "ok"
+        while True:
+            done, _ = os.waitpid(pid, os.WNOHANG)
+            if done:
+                break
+            if time.time() > deadline:
+                try:
+                    os.killpg(pid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+                os.waitpid(pid, 0)
+                status = "killed"
+                break
+            time.sleep(0.002)
+        if status == "ok" and os.path.exists(report_path):
+            with open(report_path) as fh:
+                data = json.load(fh)
+        else:
+            data = {"tests": [], "collect_errors": [], "exit_code": -9, "wall": None}
+            status = "killed" if status == "killed" else "crashed"
+        data["status"] = status
+        out.write(json.dumps(data) + "\n")
+        out.flush()
 
 
 if __name__ == "__main__":

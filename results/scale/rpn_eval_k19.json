@@ -1,0 +1,40 @@
+{
+ "bug": "rpn_eval",
+ "k": 19,
+ "loc": 205,
+ "n_candidates": 1878,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 3,
+ "executions": 568,
+ "seconds": 190.7
+}

@@ -1,0 +1,15 @@
+{"step": "observe", "depth": 1, "passed": 1, "failing": 5, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 4, "op": "CMP", "desc": "Gt -> Lt", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 4, "op": "CMP", "desc": "Gt -> LtE", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 4, "op": "CMP", "desc": "Gt -> GtE", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 4, "op": "CMP", "desc": "Gt -> Eq", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 4, "op": "CMP", "desc": "Gt -> NotEq", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 4, "op": "CONST", "desc": "0 -> 1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 4, "op": "CONST", "desc": "0 -> -1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 4, "op": "ARITH", "desc": "Mod -> Add", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 4, "op": "ARITH", "desc": "Mod -> Sub", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 4, "op": "ARITH", "desc": "Mod -> Mult", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 4, "op": "ARITH", "desc": "Mod -> FloorDiv", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 4, "op": "ARITH", "desc": "Mod -> Div", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 4, "op": "BOOL", "desc": "negar condicion", "passed": 2, "accepted": false}
+{"step": "validate", "depth": 1, "n": 14, "line": 4, "op": "CALLSWAP", "desc": "any -> all", "passed": 6, "accepted": true}

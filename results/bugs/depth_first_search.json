@@ -1,0 +1,196 @@
+{
+ "bug": "depth_first_search",
+ "loc": 11,
+ "n_lines": 7,
+ "n_candidates": 38,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 3,
+   "patch_desc": "L10 VAR: nextnode -> goalnode",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def depth_first_search(startnode, goalnode):\n    nodesvisited = set()\n\n    def search_from(node):\n        if node in nodesvisited:\n            return False\n        elif node is goalnode:\n            return True\n        else:\n            return any((search_from(goalnode) for nextnode in node.successors))\n    return search_from(startnode)\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 3,
+   "patch_desc": "L10 VAR: nextnode -> goalnode",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def depth_first_search(startnode, goalnode):\n    nodesvisited = set()\n\n    def search_from(node):\n        if node in nodesvisited:\n            return False\n        elif node is goalnode:\n            return True\n        else:\n            return any((search_from(goalnode) for nextnode in node.successors))\n    return search_from(startnode)\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 2,
+   "patch_desc": "L10 VAR: nextnode -> goalnode",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def depth_first_search(startnode, goalnode):\n    nodesvisited = set()\n\n    def search_from(node):\n        if node in nodesvisited:\n            return False\n        elif node is goalnode:\n            return True\n        else:\n            return any((search_from(goalnode) for nextnode in node.successors))\n    return search_from(startnode)\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 18,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 27,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 20,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 4,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 4,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 19,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 14,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 19,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 15,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 19,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 20,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 8,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 32,
+    "patch_desc": "L10 VAR: nextnode -> goalnode",
+    "depth": 1,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 2,
+   "patch_desc": "L10 VAR: nextnode -> goalnode",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def depth_first_search(startnode, goalnode):\n    nodesvisited = set()\n\n    def search_from(node):\n        if node in nodesvisited:\n            return False\n        elif node is goalnode:\n            return True\n        else:\n            return any((search_from(goalnode) for nextnode in node.successors))\n    return search_from(startnode)\n"
+  }
+ },
+ "n_tests": 5,
+ "initial_failing": 1,
+ "failure_types": {
+  "RecursionError": 1
+ },
+ "seconds_single_edit_space": 0.05,
+ "seconds_depth2": 0.02,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [],
+ "insert_points": [
+  10
+ ],
+ "rank": {}
+}

@@ -1,0 +1,40 @@
+{
+ "bug": "next_permutation",
+ "k": 19,
+ "loc": 201,
+ "n_candidates": 1902,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt"
+  },
+  "C0": [
+   {
+    "fixed": true,
+    "validations": 196
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 8,
+ "executions": 624,
+ "seconds": 202.8
+}

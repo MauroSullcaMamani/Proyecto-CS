@@ -1,0 +1,34 @@
+{"step": "observe", "depth": 1, "passed": 1, "failing": 4, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 3, "op": "VAR", "desc": "arr -> rest_subsets", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 3, "op": "VAR", "desc": "arr -> first", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 3, "op": "VAR", "desc": "arr -> rest", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 3, "op": "VAR", "desc": "arr -> subset", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 3, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 4, "op": "VAR", "desc": "rest -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 4, "op": "VAR", "desc": "rest -> rest_subsets", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 4, "op": "VAR", "desc": "rest -> first", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 4, "op": "VAR", "desc": "rest -> subset", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 4, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 5, "op": "ARITH", "desc": "Add -> Sub", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 5, "op": "ARITH", "desc": "Add -> Mult", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 5, "op": "ARITH", "desc": "Add -> FloorDiv", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 14, "line": 5, "op": "ARITH", "desc": "Add -> Div", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 15, "line": 5, "op": "ARITH", "desc": "Add -> Mod", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 16, "line": 5, "op": "VAR", "desc": "subset -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 17, "line": 5, "op": "VAR", "desc": "subset -> rest_subsets", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 18, "line": 5, "op": "VAR", "desc": "subset -> first", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 19, "line": 5, "op": "VAR", "desc": "subset -> rest", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 20, "line": 5, "op": "VAR", "desc": "rest_subsets -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 21, "line": 5, "op": "VAR", "desc": "rest_subsets -> first", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 22, "line": 5, "op": "VAR", "desc": "rest_subsets -> rest", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 23, "line": 5, "op": "VAR", "desc": "rest_subsets -> subset", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 24, "line": 5, "op": "VAR", "desc": "first -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 25, "line": 5, "op": "VAR", "desc": "first -> rest_subsets", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 26, "line": 5, "op": "VAR", "desc": "first -> rest", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 27, "line": 5, "op": "VAR", "desc": "first -> subset", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 28, "line": 2, "op": "BOOL", "desc": "negar condicion", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 29, "line": 2, "op": "VAR", "desc": "arr -> rest_subsets", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 30, "line": 2, "op": "VAR", "desc": "arr -> first", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 31, "line": 2, "op": "VAR", "desc": "arr -> rest", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 32, "line": 2, "op": "VAR", "desc": "arr -> subset", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 33, "line": 2, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}

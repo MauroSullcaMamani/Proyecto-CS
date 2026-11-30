@@ -1,0 +1,40 @@
+{
+ "bug": "bitcount",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1770,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 9,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 4,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 9,
+ "executions": 552,
+ "seconds": 734.2
+}

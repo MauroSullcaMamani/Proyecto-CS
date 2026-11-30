@@ -1,0 +1,200 @@
+{
+ "bug": "levenshtein",
+ "loc": 7,
+ "n_lines": 5,
+ "n_candidates": 88,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 41,
+   "patch_desc": "L5 CONST: 1 -> 0",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def levenshtein(source, target):\n    if source == '' or target == '':\n        return len(source) or len(target)\n    elif source[0] == target[0]:\n        return 0 + levenshtein(source[1:], target[1:])\n    else:\n        return 1 + min(levenshtein(source, target[1:]), levenshtein(source[1:], target[1:]), levenshtein(source[1:], target))\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L5 CONST: 1 -> 0",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def levenshtein(source, target):\n    if source == '' or target == '':\n        return len(source) or len(target)\n    elif source[0] == target[0]:\n        return 0 + levenshtein(source[1:], target[1:])\n    else:\n        return 1 + min(levenshtein(source, target[1:]), levenshtein(source[1:], target[1:]), levenshtein(source[1:], target))\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L5 CONST: 1 -> 0",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def levenshtein(source, target):\n    if source == '' or target == '':\n        return len(source) or len(target)\n    elif source[0] == target[0]:\n        return 0 + levenshtein(source[1:], target[1:])\n    else:\n        return 1 + min(levenshtein(source, target[1:]), levenshtein(source[1:], target[1:]), levenshtein(source[1:], target))\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 19,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 24,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 36,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 28,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 58,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 76,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 28,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 54,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 41,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 63,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 41,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 11,
+    "patch_desc": "L5 CONST: 1 -> 0",
+    "depth": 1,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L5 CONST: 1 -> 0",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def levenshtein(source, target):\n    if source == '' or target == '':\n        return len(source) or len(target)\n    elif source[0] == target[0]:\n        return 0 + levenshtein(source[1:], target[1:])\n    else:\n        return 1 + min(levenshtein(source, target[1:]), levenshtein(source[1:], target[1:]), levenshtein(source[1:], target))\n"
+  }
+ },
+ "n_tests": 7,
+ "initial_failing": 5,
+ "failure_types": {
+  "AssertionError": 5
+ },
+ "seconds_single_edit_space": 0.16,
+ "seconds_depth2": 0.05,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  5
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 4,
+  "cobertura": 2,
+  "orden_fuente": 4
+ }
+}

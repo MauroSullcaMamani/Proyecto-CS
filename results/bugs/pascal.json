@@ -1,0 +1,201 @@
+{
+ "bug": "pascal",
+ "loc": 10,
+ "n_lines": 9,
+ "n_candidates": 178,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L5 OFFBY1: range arg1 +1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def pascal(n):\n    rows = [[1]]\n    for r in range(1, n):\n        row = []\n        for c in range(0, r + 1):\n            upleft = rows[r - 1][c - 1] if c > 0 else 0\n            upright = rows[r - 1][c] if c < r else 0\n            row.append(upleft + upright)\n        rows.append(row)\n    return rows\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 53,
+   "patch_desc": "L5 OFFBY1: range arg1 +1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def pascal(n):\n    rows = [[1]]\n    for r in range(1, n):\n        row = []\n        for c in range(0, r + 1):\n            upleft = rows[r - 1][c - 1] if c > 0 else 0\n            upright = rows[r - 1][c] if c < r else 0\n            row.append(upleft + upright)\n        rows.append(row)\n    return rows\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 53,
+   "patch_desc": "L5 OFFBY1: range arg1 +1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def pascal(n):\n    rows = [[1]]\n    for r in range(1, n):\n        row = []\n        for c in range(0, r + 1):\n            upleft = rows[r - 1][c - 1] if c > 0 else 0\n            upright = rows[r - 1][c] if c < r else 0\n            row.append(upleft + upright)\n        rows.append(row)\n    return rows\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 80,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 143,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 167,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 167,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 4,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 58,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 117,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 167,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 139,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 147,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 31,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 153,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 167,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 104,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 103,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 84,
+    "patch_desc": "L5 OFFBY1: range arg1 +1",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 53,
+   "patch_desc": "L5 OFFBY1: range arg1 +1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def pascal(n):\n    rows = [[1]]\n    for r in range(1, n):\n        row = []\n        for c in range(0, r + 1):\n            upleft = rows[r - 1][c - 1] if c > 0 else 0\n            upright = rows[r - 1][c] if c < r else 0\n            row.append(upleft + upright)\n        rows.append(row)\n    return rows\n"
+  }
+ },
+ "n_tests": 5,
+ "initial_failing": 4,
+ "failure_types": {
+  "AssertionError": 1,
+  "IndexError": 3
+ },
+ "seconds_single_edit_space": 0.31,
+ "seconds_depth2": 0.12,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  5
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 5,
+  "cobertura": 3,
+  "orden_fuente": 4
+ }
+}

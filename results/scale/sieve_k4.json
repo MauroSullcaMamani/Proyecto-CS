@@ -1,0 +1,40 @@
+{
+ "bug": "sieve",
+ "k": 4,
+ "loc": 50,
+ "n_candidates": 289,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 33,
+   "patch_desc": "L4 CALLSWAP: any -> all"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L4 CALLSWAP: any -> all"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L4 CALLSWAP: any -> all"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 30
+   },
+   {
+    "fixed": true,
+    "validations": 51
+   }
+  ]
+ },
+ "initial_failing": 5,
+ "executions": 240,
+ "seconds": 34.0
+}

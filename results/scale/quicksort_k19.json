@@ -1,0 +1,40 @@
+{
+ "bug": "quicksort",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1819,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 1,
+ "executions": 584,
+ "seconds": 180.0
+}

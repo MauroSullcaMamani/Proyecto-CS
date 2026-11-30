@@ -1,0 +1,40 @@
+{
+ "bug": "pascal",
+ "k": 19,
+ "loc": 202,
+ "n_candidates": 1910,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L5 OFFBY1: range arg1 +1"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 53,
+   "patch_desc": "L5 OFFBY1: range arg1 +1"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 53,
+   "patch_desc": "L5 OFFBY1: range arg1 +1"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 4,
+ "executions": 581,
+ "seconds": 191.9
+}

@@ -1,0 +1,15 @@
+bucketsort             cand=82   plausibles=1   correctos=1   equivalentes(todos)=1   18s
+depth_first_search     cand=38   plausibles=1   correctos=0   equivalentes(todos)=0   16s
+bitcount               cand=26   plausibles=1   correctos=1   equivalentes(todos)=1   178s
+gcd                    cand=20   plausibles=1   correctos=1   equivalentes(todos)=1   11s
+hanoi                  cand=115  plausibles=1   correctos=1   equivalentes(todos)=1   44s
+knapsack               cand=232  plausibles=1   correctos=1   equivalentes(todos)=1   50s
+levenshtein            cand=88   plausibles=0   correctos=0   equivalentes(todos)=2   57s
+minimum_spanning_tree  cand=162  plausibles=1   correctos=1   equivalentes(todos)=1   27s
+next_permutation       cand=170  plausibles=3   correctos=3   equivalentes(todos)=3   31s
+pascal                 cand=178  plausibles=1   correctos=1   equivalentes(todos)=1   31s
+quicksort              cand=87   plausibles=2   correctos=2   equivalentes(todos)=2   18s
+find_first_in_sorted   cand=152  plausibles=2   correctos=2   equivalentes(todos)=2   424s
+sieve                  cand=54   plausibles=1   correctos=1   equivalentes(todos)=1   10s
+rpn_eval               cand=146  plausibles=2   correctos=2   equivalentes(todos)=2   27s
+listo

@@ -1,0 +1,200 @@
+{
+ "bug": "knapsack",
+ "loc": 10,
+ "n_lines": 8,
+ "n_candidates": 232,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight <= j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight <= j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight <= j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 66,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 129,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 108,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 170,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 214,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 130,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 44,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 45,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 174,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 148,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 149,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 41,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 214,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 88,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 191,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L8 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight <= j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n"
+  }
+ },
+ "n_tests": 10,
+ "initial_failing": 6,
+ "failure_types": {
+  "AssertionError": 6
+ },
+ "seconds_single_edit_space": 0.56,
+ "seconds_depth2": 0.17,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  8
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 6,
+  "cobertura": 6,
+  "orden_fuente": 6
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "bug": "hanoi",
+ "loc": 8,
+ "n_lines": 7,
+ "n_candidates": 115,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L6 VAR: helper -> end",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def hanoi(height, start=1, end=3):\n    steps = []\n    if height > 0:\n        helper = ({1, 2, 3} - {start} - {end}).pop()\n        steps.extend(hanoi(height - 1, start, helper))\n        steps.append((start, end))\n        steps.extend(hanoi(height - 1, helper, end))\n    return steps\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L6 VAR: helper -> end",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def hanoi(height, start=1, end=3):\n    steps = []\n    if height > 0:\n        helper = ({1, 2, 3} - {start} - {end}).pop()\n        steps.extend(hanoi(height - 1, start, helper))\n        steps.append((start, end))\n        steps.extend(hanoi(height - 1, helper, end))\n    return steps\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L6 VAR: helper -> end",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def hanoi(height, start=1, end=3):\n    steps = []\n    if height > 0:\n        helper = ({1, 2, 3} - {start} - {end}).pop()\n        steps.extend(hanoi(height - 1, start, helper))\n        steps.append((start, end))\n        steps.extend(hanoi(height - 1, helper, end))\n    return steps\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 12,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 96,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 77,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 96,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 39,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 109,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 105,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 43,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 12,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 82,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 109,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 82,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 57,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 67,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 108,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 95,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 12,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 109,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 81,
+    "patch_desc": "L6 VAR: helper -> end",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L6 VAR: helper -> end",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def hanoi(height, start=1, end=3):\n    steps = []\n    if height > 0:\n        helper = ({1, 2, 3} - {start} - {end}).pop()\n        steps.extend(hanoi(height - 1, start, helper))\n        steps.append((start, end))\n        steps.extend(hanoi(height - 1, helper, end))\n    return steps\n"
+  }
+ },
+ "n_tests": 8,
+ "initial_failing": 7,
+ "failure_types": {
+  "AssertionError": 7
+ },
+ "seconds_single_edit_space": 0.19,
+ "seconds_depth2": 0.06,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  6
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 5,
+  "cobertura": 3,
+  "orden_fuente": 5
+ }
+}

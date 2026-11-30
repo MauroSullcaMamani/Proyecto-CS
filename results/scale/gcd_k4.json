@@ -1,0 +1,40 @@
+{
+ "bug": "gcd",
+ "k": 4,
+ "loc": 49,
+ "n_candidates": 255,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 17,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 6
+   },
+   {
+    "fixed": true,
+    "validations": 65
+   }
+  ]
+ },
+ "initial_failing": 5,
+ "executions": 251,
+ "seconds": 59.8
+}

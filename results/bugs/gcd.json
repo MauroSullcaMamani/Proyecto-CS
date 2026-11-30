@@ -1,0 +1,200 @@
+{
+ "bug": "gcd",
+ "loc": 5,
+ "n_lines": 3,
+ "n_candidates": 20,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 17,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def gcd(a, b):\n    if b == 0:\n        return a\n    else:\n        return gcd(b, a % b)\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def gcd(a, b):\n    if b == 0:\n        return a\n    else:\n        return gcd(b, a % b)\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def gcd(a, b):\n    if b == 0:\n        return a\n    else:\n        return gcd(b, a % b)\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 16,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L5 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def gcd(a, b):\n    if b == 0:\n        return a\n    else:\n        return gcd(b, a % b)\n"
+  }
+ },
+ "n_tests": 6,
+ "initial_failing": 5,
+ "failure_types": {
+  "RecursionError": 5
+ },
+ "seconds_single_edit_space": 0.01,
+ "seconds_depth2": 0.0,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  5
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 3,
+  "cobertura": 1,
+  "orden_fuente": 3
+ }
+}

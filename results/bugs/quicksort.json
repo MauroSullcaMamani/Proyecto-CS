@@ -1,0 +1,200 @@
+{
+ "bug": "quicksort",
+ "loc": 7,
+ "n_lines": 6,
+ "n_candidates": 87,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def quicksort(arr):\n    if not arr:\n        return []\n    pivot = arr[0]\n    lesser = quicksort([x for x in arr[1:] if x <= pivot])\n    greater = quicksort([x for x in arr[1:] if x > pivot])\n    return lesser + [pivot] + greater\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def quicksort(arr):\n    if not arr:\n        return []\n    pivot = arr[0]\n    lesser = quicksort([x for x in arr[1:] if x <= pivot])\n    greater = quicksort([x for x in arr[1:] if x > pivot])\n    return lesser + [pivot] + greater\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def quicksort(arr):\n    if not arr:\n        return []\n    pivot = arr[0]\n    lesser = quicksort([x for x in arr[1:] if x <= pivot])\n    greater = quicksort([x for x in arr[1:] if x > pivot])\n    return lesser + [pivot] + greater\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 8,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 8,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 14,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 7,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 25,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 38,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 38,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 31,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 30,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 31,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 36,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 10,
+    "patch_desc": "L6 CMP: Gt -> GtE",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 1,
+    "patch_desc": "L5 CMP: Lt -> LtE",
+    "depth": 1,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L5 CMP: Lt -> LtE",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def quicksort(arr):\n    if not arr:\n        return []\n    pivot = arr[0]\n    lesser = quicksort([x for x in arr[1:] if x <= pivot])\n    greater = quicksort([x for x in arr[1:] if x > pivot])\n    return lesser + [pivot] + greater\n"
+  }
+ },
+ "n_tests": 13,
+ "initial_failing": 1,
+ "failure_types": {
+  "AssertionError": 1
+ },
+ "seconds_single_edit_space": 0.13,
+ "seconds_depth2": 0.04,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  6
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 5,
+  "cobertura": 5,
+  "orden_fuente": 5
+ }
+}

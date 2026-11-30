@@ -184,3 +184,36 @@ def test_extract_code():
 
 def test_statement_lines_skip_def():
     assert 1 not in statement_lines("def f():\n    return 1\n")
+
+
+def test_oracle_detects_divergence_and_equivalence():
+    from tdaa.oracle import differential_check
+    ref = "def f(x):\n    return abs(x)\n"
+    same = "def f(x):\n    return x if x >= 0 else -x\n"
+    wrong = "def f(x):\n    return x\n"
+    inputs = [(i,) for i in range(-5, 6)]
+    assert differential_check(same, ref, "f", inputs).equivalent
+    r = differential_check(wrong, ref, "f", inputs)
+    assert not r.equivalent and r.diverged == 5 and "entrada=(-5,)" in r.counterexample
+
+
+def test_oracle_survives_infinite_loop_in_patch():
+    from tdaa.oracle import differential_check
+    ref = "def f(x):\n    return x\n"
+    loop = "def f(x):\n    while True:\n        pass\n"
+    r = differential_check(loop, ref, "f", [(i,) for i in range(50)], timeout=0.05)
+    assert not r.equivalent and r.truncated and r.kinds == {"tiempo limite": 3}
+
+
+def test_agent_with_oracle_rejects_overfitting_patch(tmp_path, sandbox):
+    from tdaa.oracle import make_oracle
+    # la suite solo prueba x=2: "x + x" y "x * x" la pasan; el oraculo rechaza la primera y el agente sigue
+    (tmp_path / "test_m.py").write_text("from mod import sq\ndef test_a(): assert sq(2) == 4\n")
+    src = normalize_source("def sq(x):\n    return x - x\n")
+    oracle = make_oracle("def sq(x):\n    return x * x\n", "sq", [(i,) for i in range(-4, 5)])
+    task = RepairTask("sq", str(tmp_path), "mod.py", ["test_m.py"])
+    without = Agent(Executor(sandbox, task)).repair(src)
+    assert without.fixed and "x + x" in without.patch          # sin oraculo acepta el parche sobreajustado
+    rep = Agent(Executor(sandbox, task), oracle=oracle).repair(src)
+    assert rep.fixed and "x * x" in rep.patch
+    assert len(rep.rejected) == 1 and "x + x" not in rep.patch and rep.rejected[0]["counterexample"]

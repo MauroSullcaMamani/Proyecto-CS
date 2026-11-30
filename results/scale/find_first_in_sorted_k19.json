@@ -1,0 +1,40 @@
+{
+ "bug": "find_first_in_sorted",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1770,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 73,
+   "patch_desc": "L4 CMP: LtE -> Lt"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L4 CMP: LtE -> Lt"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L4 CMP: LtE -> Lt"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 192
+   }
+  ]
+ },
+ "initial_failing": 3,
+ "executions": 612,
+ "seconds": 784.6
+}

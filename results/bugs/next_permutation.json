@@ -1,0 +1,200 @@
+{
+ "bug": "next_permutation",
+ "loc": 9,
+ "n_lines": 8,
+ "n_candidates": 170,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def next_permutation(perm):\n    for i in range(len(perm) - 2, -1, -1):\n        if perm[i] < perm[i + 1]:\n            for j in range(len(perm) - 1, i, -1):\n                if perm[j] > perm[i]:\n                    next_perm = list(perm)\n                    next_perm[i], next_perm[j] = (perm[j], perm[i])\n                    next_perm[i + 1:] = reversed(next_perm[i + 1:])\n                    return next_perm\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def next_permutation(perm):\n    for i in range(len(perm) - 2, -1, -1):\n        if perm[i] < perm[i + 1]:\n            for j in range(len(perm) - 1, i, -1):\n                if perm[j] > perm[i]:\n                    next_perm = list(perm)\n                    next_perm[i], next_perm[j] = (perm[j], perm[i])\n                    next_perm[i + 1:] = reversed(next_perm[i + 1:])\n                    return next_perm\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def next_permutation(perm):\n    for i in range(len(perm) - 2, -1, -1):\n        if perm[i] < perm[i + 1]:\n            for j in range(len(perm) - 1, i, -1):\n                if perm[j] > perm[i]:\n                    next_perm = list(perm)\n                    next_perm[i], next_perm[j] = (perm[j], perm[i])\n                    next_perm[i + 1:] = reversed(next_perm[i + 1:])\n                    return next_perm\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 115,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 35,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 149,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 149,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 33,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 119,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 86,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 149,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 127,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 111,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 48,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 149,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 116,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 70,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 59,
+    "patch_desc": "L5 CMP: Lt -> Gt",
+    "depth": 1,
+    "identical_to_reference": false
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L5 CMP: Lt -> Gt",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def next_permutation(perm):\n    for i in range(len(perm) - 2, -1, -1):\n        if perm[i] < perm[i + 1]:\n            for j in range(len(perm) - 1, i, -1):\n                if perm[j] > perm[i]:\n                    next_perm = list(perm)\n                    next_perm[i], next_perm[j] = (perm[j], perm[i])\n                    next_perm[i + 1:] = reversed(next_perm[i + 1:])\n                    return next_perm\n"
+  }
+ },
+ "n_tests": 8,
+ "initial_failing": 8,
+ "failure_types": {
+  "AssertionError": 8
+ },
+ "seconds_single_edit_space": 0.39,
+ "seconds_depth2": 0.13,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  5
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 4,
+  "cobertura": 4,
+  "orden_fuente": 4
+ }
+}

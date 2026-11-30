@@ -1,0 +1,40 @@
+{
+ "bug": "minimum_spanning_tree",
+ "k": 4,
+ "loc": 55,
+ "n_candidates": 397,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L9 VAR: v -> u"
+  },
+  "C0": [
+   {
+    "fixed": true,
+    "validations": 65
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 58
+   }
+  ]
+ },
+ "initial_failing": 3,
+ "executions": 272,
+ "seconds": 40.5
+}

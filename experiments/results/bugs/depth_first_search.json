@@ -1,0 +1,876 @@
+{
+ "name": "depth_first_search",
+ "loc": 12,
+ "candidates": 62,
+ "operators": [
+  "CRP",
+  "NEG",
+  "OBO",
+  "ROR",
+  "SCR",
+  "SDL",
+  "SVR"
+ ],
+ "baseline": {
+  "failing": 1,
+  "passing": 4,
+  "timeouts": 0,
+  "exc": [
+   "RecursionError"
+  ]
+ },
+ "plausible": [
+  {
+   "cid": 46,
+   "line": 11,
+   "operator": "SVR",
+   "edit": "nextnode -> goalnode",
+   "identical": false,
+   "source": "def depth_first_search(startnode, goalnode):\n    nodesvisited = set()\n\n    def search_from(node):\n        if node in nodesvisited:\n            return False\n        elif node is goalnode:\n            return True\n        else:\n            return any((search_from(goalnode) for nextnode in node.successors))\n    return search_from(startnode)\n'\\nDepth-first Search\\n\\n\\nInput:\\n    startnode: A digraph node\\n    goalnode: A digraph node\\n\\nOutput:\\n    Whether goalnode is reachable from startnode\\n'\n"
+  }
+ ],
+ "runs": [
+  {
+   "level": 0,
+   "seed": 0,
+   "fixed": true,
+   "validations": 49,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 1,
+   "fixed": true,
+   "validations": 16,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 2,
+   "fixed": true,
+   "validations": 11,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 3,
+   "fixed": true,
+   "validations": 56,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 4,
+   "fixed": true,
+   "validations": 22,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 5,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 6,
+   "fixed": true,
+   "validations": 31,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 7,
+   "fixed": true,
+   "validations": 27,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 8,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 9,
+   "fixed": true,
+   "validations": 20,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 10,
+   "fixed": true,
+   "validations": 11,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 11,
+   "fixed": true,
+   "validations": 5,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 12,
+   "fixed": true,
+   "validations": 60,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 13,
+   "fixed": true,
+   "validations": 26,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 14,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 15,
+   "fixed": true,
+   "validations": 5,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 16,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 17,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 18,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 19,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 20,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 21,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 22,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 23,
+   "fixed": true,
+   "validations": 53,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 24,
+   "fixed": true,
+   "validations": 12,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 25,
+   "fixed": true,
+   "validations": 25,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 26,
+   "fixed": true,
+   "validations": 2,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 27,
+   "fixed": true,
+   "validations": 54,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 28,
+   "fixed": true,
+   "validations": 51,
+   "cid": 46
+  },
+  {
+   "level": 0,
+   "seed": 29,
+   "fixed": true,
+   "validations": 46,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 0,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 1,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 2,
+   "fixed": true,
+   "validations": 11,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 3,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 4,
+   "fixed": true,
+   "validations": 22,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 5,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 6,
+   "fixed": true,
+   "validations": 23,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 7,
+   "fixed": true,
+   "validations": 19,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 8,
+   "fixed": true,
+   "validations": 18,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 9,
+   "fixed": true,
+   "validations": 20,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 10,
+   "fixed": true,
+   "validations": 10,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 11,
+   "fixed": true,
+   "validations": 5,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 12,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 13,
+   "fixed": true,
+   "validations": 25,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 14,
+   "fixed": true,
+   "validations": 23,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 15,
+   "fixed": true,
+   "validations": 5,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 16,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 17,
+   "fixed": true,
+   "validations": 19,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 18,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 19,
+   "fixed": true,
+   "validations": 9,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 20,
+   "fixed": true,
+   "validations": 24,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 21,
+   "fixed": true,
+   "validations": 18,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 22,
+   "fixed": true,
+   "validations": 23,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 23,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 24,
+   "fixed": true,
+   "validations": 5,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 25,
+   "fixed": true,
+   "validations": 25,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 26,
+   "fixed": true,
+   "validations": 1,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 27,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 28,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 1,
+   "seed": 29,
+   "fixed": true,
+   "validations": 25,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 0,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 1,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 2,
+   "fixed": true,
+   "validations": 41,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 3,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 4,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 5,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 6,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 7,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 8,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 9,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 10,
+   "fixed": true,
+   "validations": 41,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 11,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 12,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 13,
+   "fixed": true,
+   "validations": 41,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 14,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 15,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 16,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 17,
+   "fixed": true,
+   "validations": 34,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 18,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 19,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 20,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 21,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 22,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 23,
+   "fixed": true,
+   "validations": 38,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 24,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 25,
+   "fixed": true,
+   "validations": 41,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 26,
+   "fixed": true,
+   "validations": 32,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 27,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 28,
+   "fixed": true,
+   "validations": 36,
+   "cid": 46
+  },
+  {
+   "level": 2,
+   "seed": 29,
+   "fixed": true,
+   "validations": 40,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 0,
+   "fixed": true,
+   "validations": 29,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 1,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 2,
+   "fixed": true,
+   "validations": 39,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 3,
+   "fixed": true,
+   "validations": 25,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 4,
+   "fixed": true,
+   "validations": 28,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 5,
+   "fixed": true,
+   "validations": 34,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 6,
+   "fixed": true,
+   "validations": 34,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 7,
+   "fixed": true,
+   "validations": 23,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 8,
+   "fixed": true,
+   "validations": 20,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 9,
+   "fixed": true,
+   "validations": 31,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 10,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 11,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 12,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 13,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 14,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 15,
+   "fixed": true,
+   "validations": 31,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 16,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 17,
+   "fixed": true,
+   "validations": 24,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 18,
+   "fixed": true,
+   "validations": 31,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 19,
+   "fixed": true,
+   "validations": 32,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 20,
+   "fixed": true,
+   "validations": 35,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 21,
+   "fixed": true,
+   "validations": 26,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 22,
+   "fixed": true,
+   "validations": 33,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 23,
+   "fixed": true,
+   "validations": 32,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 24,
+   "fixed": true,
+   "validations": 26,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 25,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 26,
+   "fixed": true,
+   "validations": 22,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 27,
+   "fixed": true,
+   "validations": 29,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 28,
+   "fixed": true,
+   "validations": 30,
+   "cid": 46
+  },
+  {
+   "level": 3,
+   "seed": 29,
+   "fixed": true,
+   "validations": 34,
+   "cid": 46
+  }
+ ],
+ "sandbox_runs": 65,
+ "seconds": 16.9
+}

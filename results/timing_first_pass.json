@@ -1,0 +1,208 @@
+{
+ "wall_seconds": 1125.4,
+ "jobs": 2,
+ "executions": 3178,
+ "cpu_seconds_sum": 1760.5,
+ "per_bug": [
+  {
+   "bug": "bitcount",
+   "executions": 10,
+   "seconds": 26.86
+  },
+  {
+   "bug": "breadth_first_search",
+   "executions": 76,
+   "seconds": 14.74
+  },
+  {
+   "bug": "bucketsort",
+   "executions": 72,
+   "seconds": 16.76
+  },
+  {
+   "bug": "depth_first_search",
+   "executions": 4,
+   "seconds": 1.19
+  },
+  {
+   "bug": "detect_cycle",
+   "executions": 26,
+   "seconds": 21.13
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "executions": 79,
+   "seconds": 135.07
+  },
+  {
+   "bug": "find_in_sorted",
+   "executions": 119,
+   "seconds": 24.2
+  },
+  {
+   "bug": "flatten",
+   "executions": 18,
+   "seconds": 3.4
+  },
+  {
+   "bug": "gcd",
+   "executions": 18,
+   "seconds": 7.03
+  },
+  {
+   "bug": "get_factors",
+   "executions": 56,
+   "seconds": 12.05
+  },
+  {
+   "bug": "hanoi",
+   "executions": 79,
+   "seconds": 20.74
+  },
+  {
+   "bug": "is_valid_parenthesization",
+   "executions": 45,
+   "seconds": 7.24
+  },
+  {
+   "bug": "kheapsort",
+   "executions": 35,
+   "seconds": 7.61
+  },
+  {
+   "bug": "knapsack",
+   "executions": 111,
+   "seconds": 20.46
+  },
+  {
+   "bug": "kth",
+   "executions": 186,
+   "seconds": 32.22
+  },
+  {
+   "bug": "lcs_length",
+   "executions": 93,
+   "seconds": 15.97
+  },
+  {
+   "bug": "levenshtein",
+   "executions": 42,
+   "seconds": 25.53
+  },
+  {
+   "bug": "lis",
+   "executions": 218,
+   "seconds": 38.19
+  },
+  {
+   "bug": "longest_common_subsequence",
+   "executions": 52,
+   "seconds": 17.13
+  },
+  {
+   "bug": "max_sublist_sum",
+   "executions": 35,
+   "seconds": 5.94
+  },
+  {
+   "bug": "mergesort",
+   "executions": 265,
+   "seconds": 900.18
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "executions": 14,
+   "seconds": 2.83
+  },
+  {
+   "bug": "next_palindrome",
+   "executions": 164,
+   "seconds": 28.65
+  },
+  {
+   "bug": "next_permutation",
+   "executions": 79,
+   "seconds": 14.33
+  },
+  {
+   "bug": "pascal",
+   "executions": 71,
+   "seconds": 12.07
+  },
+  {
+   "bug": "possible_change",
+   "executions": 60,
+   "seconds": 22.62
+  },
+  {
+   "bug": "powerset",
+   "executions": 34,
+   "seconds": 5.51
+  },
+  {
+   "bug": "quicksort",
+   "executions": 15,
+   "seconds": 3.31
+  },
+  {
+   "bug": "reverse_linked_list",
+   "executions": 19,
+   "seconds": 7.31
+  },
+  {
+   "bug": "rpn_eval",
+   "executions": 24,
+   "seconds": 4.78
+  },
+  {
+   "bug": "shortest_path_length",
+   "executions": 295,
+   "seconds": 56.96
+  },
+  {
+   "bug": "shortest_path_lengths",
+   "executions": 137,
+   "seconds": 26.3
+  },
+  {
+   "bug": "shortest_paths",
+   "executions": 120,
+   "seconds": 21.3
+  },
+  {
+   "bug": "shunting_yard",
+   "executions": 102,
+   "seconds": 19.62
+  },
+  {
+   "bug": "sieve",
+   "executions": 34,
+   "seconds": 5.9
+  },
+  {
+   "bug": "sqrt",
+   "executions": 53,
+   "seconds": 82.96
+  },
+  {
+   "bug": "subsequences",
+   "executions": 107,
+   "seconds": 30.01
+  },
+  {
+   "bug": "to_base",
+   "executions": 73,
+   "seconds": 33.52
+  },
+  {
+   "bug": "topological_ordering",
+   "executions": 48,
+   "seconds": 11.1
+  },
+  {
+   "bug": "wrap",
+   "executions": 90,
+   "seconds": 17.83
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+collecting ... collected 16 items
+tests/test_framework.py::test_candidates_are_unique_and_compile PASSED   [  6%]
+tests/test_framework.py::test_expected_operators_present PASSED          [ 12%]
+tests/test_framework.py::test_baseline_reports_structured_failures PASSED [ 18%]
+tests/test_framework.py::test_sandbox_rolls_back_and_never_touches_project PASSED [ 25%]
+tests/test_framework.py::test_infinite_loop_becomes_timeout_with_location PASSED [ 31%]
+tests/test_framework.py::test_syntax_error_candidate_is_contained PASSED [ 37%]
+tests/test_framework.py::test_memory_bomb_is_contained PASSED            [ 43%]
+tests/test_framework.py::test_ochiai_prefers_lines_only_failing_tests_execute PASSED [ 50%]
+tests/test_framework.py::test_traceback_scores_and_levels PASSED         [ 56%]
+tests/test_framework.py::test_agent_repairs_demo_at_every_level[0] PASSED [ 62%]
+tests/test_framework.py::test_agent_repairs_demo_at_every_level[1] PASSED [ 68%]
+tests/test_framework.py::test_agent_repairs_demo_at_every_level[2] PASSED [ 75%]
+tests/test_framework.py::test_agent_repairs_demo_at_every_level[3] PASSED [ 81%]
+tests/test_framework.py::test_agent_respects_budget PASSED               [ 87%]
+tests/test_framework.py::test_validation_cache_avoids_reruns PASSED      [ 93%]
+tests/test_framework.py::test_llm_proposer_loop_with_stub_server PASSED  [100%]
+============================= 16 passed in 20.12s ==============================

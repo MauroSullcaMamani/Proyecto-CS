@@ -1,0 +1,5 @@
+{"step": "observe", "depth": 1, "passed": 0, "failing": 9, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 3, "op": "BOOL", "desc": "negar condicion", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 3, "op": "VAR", "desc": "n -> count", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 3, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 4, "op": "ARITH", "desc": "BitXor -> BitAnd", "passed": 9, "accepted": true}

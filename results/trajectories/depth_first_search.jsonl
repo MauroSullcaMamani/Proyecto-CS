@@ -1,0 +1,3 @@
+{"step": "observe", "depth": 1, "passed": 4, "failing": 1, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 10, "op": "VAR", "desc": "nextnode -> startnode", "passed": 2, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 10, "op": "VAR", "desc": "nextnode -> goalnode", "passed": 5, "accepted": true}

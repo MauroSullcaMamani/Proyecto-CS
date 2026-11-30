@@ -1,0 +1,12 @@
+TDAA | objetivo: python_programs/breadth_first_search.py | nivel: BINARY | presupuesto: 200 | red aislada: sí
+[observar ] 1 pruebas fallan, 4 pasan  | primer fallo: IndexError
+[validar  ] #60  L11  SCR True -> queue                      -> TODAS LAS PRUEBAS PASAN
+[parche   ]
+    --- original
+    +++ reparado
+    @@ -7,3 +7,3 @@
+         nodesseen.add(startnode)
+    -    while True:
+    +    while queue:
+             node = queue.popleft()
+[resumen  ] REPARADO | validaciones: 60 | ejecuciones en sandbox: 61 | 10.5 s

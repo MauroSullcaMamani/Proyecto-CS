@@ -1,0 +1,200 @@
+{
+ "bug": "rpn_eval",
+ "loc": 13,
+ "n_lines": 9,
+ "n_candidates": 146,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def rpn_eval(tokens):\n\n    def op(symbol, a, b):\n        return {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}[symbol](b, a)\n    stack = []\n    for token in tokens:\n        if isinstance(token, float):\n            stack.append(token)\n        else:\n            a = stack.pop()\n            b = stack.pop()\n            stack.append(op(token, a, b))\n    return stack.pop()\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def rpn_eval(tokens):\n\n    def op(symbol, a, b):\n        return {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}[symbol](b, a)\n    stack = []\n    for token in tokens:\n        if isinstance(token, float):\n            stack.append(token)\n        else:\n            a = stack.pop()\n            b = stack.pop()\n            stack.append(op(token, a, b))\n    return stack.pop()\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def rpn_eval(tokens):\n\n    def op(symbol, a, b):\n        return {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}[symbol](b, a)\n    stack = []\n    for token in tokens:\n        if isinstance(token, float):\n            stack.append(token)\n        else:\n            a = stack.pop()\n            b = stack.pop()\n            stack.append(op(token, a, b))\n    return stack.pop()\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 2,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 14,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 34,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 36,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 15,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 38,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 54,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 9,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 47,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 49,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 14,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 35,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 29,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 31,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 28,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 20,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 28,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 32,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 41,
+    "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+    "depth": 1,
+    "identical_to_reference": false
+   },
+   {
+    "fixed": true,
+    "validations": 33,
+    "patch_desc": "L12 ARGSWAP: intercambiar args 1,2",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 23,
+   "patch_desc": "L4 ARGSWAP: intercambiar args 0,1",
+   "depth": 1,
+   "identical_to_reference": false,
+   "patch": "def rpn_eval(tokens):\n\n    def op(symbol, a, b):\n        return {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}[symbol](b, a)\n    stack = []\n    for token in tokens:\n        if isinstance(token, float):\n            stack.append(token)\n        else:\n            a = stack.pop()\n            b = stack.pop()\n            stack.append(op(token, a, b))\n    return stack.pop()\n"
+  }
+ },
+ "n_tests": 6,
+ "initial_failing": 3,
+ "failure_types": {
+  "AssertionError": 3
+ },
+ "seconds_single_edit_space": 0.38,
+ "seconds_depth2": 0.11,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  12
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 8,
+  "cobertura": 8,
+  "orden_fuente": 8
+ }
+}

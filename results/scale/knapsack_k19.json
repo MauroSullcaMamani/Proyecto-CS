@@ -1,0 +1,40 @@
+{
+ "bug": "knapsack",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1770,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 110,
+   "patch_desc": "L8 CMP: Lt -> LtE"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 142
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 6,
+ "executions": 566,
+ "seconds": 188.8
+}

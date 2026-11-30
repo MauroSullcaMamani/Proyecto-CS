@@ -1,0 +1,415 @@
+{
+ "programas": 40,
+ "con_parche_plausible": 18,
+ "semillas": 30,
+ "candidatos": 5615,
+ "candidatos_mediana": 118.5,
+ "parches_plausibles": 37,
+ "veredictos": {
+  "identico": 13,
+  "sobreajustado": 6,
+  "equivalente": 18
+ },
+ "ejecuciones_sandbox": 5735,
+ "segundos": 2274.7,
+ "senal_inicial": {
+  "timeout": 2,
+  "excepción en el programa": 12,
+  "solo aserción": 26
+ },
+ "operador_plausibles": {
+  "AOR": 2,
+  "SCR": 3,
+  "SVR": 4,
+  "ROR": 7,
+  "OBO": 14,
+  "ARG": 3,
+  "AOD": 2,
+  "CRP": 1,
+  "NEG": 1
+ },
+ "niveles": {
+  "0": {
+   "media": 70.2,
+   "mediana": 45.0,
+   "reparados_en": {
+    "5": 1.3,
+    "10": 2.77,
+    "25": 5.63,
+    "50": 9.53,
+    "100": 13.27,
+    "200": 16.73
+   },
+   "parche_final": {
+    "identico": 49.3,
+    "sobreajustado": 16.9,
+    "equivalente": 33.9
+   }
+  },
+  "1": {
+   "media": 53.5,
+   "mediana": 28.0,
+   "reparados_en": {
+    "5": 2.67,
+    "10": 5.07,
+    "25": 8.53,
+    "50": 11.4,
+    "100": 14.83,
+    "200": 17.17
+   },
+   "parche_final": {
+    "identico": 51.5,
+    "sobreajustado": 14.6,
+    "equivalente": 33.9
+   },
+   "wilcoxon_vs_L0": {
+    "W": 2.0,
+    "p": 0.0152
+   },
+   "reduccion_vs_L0_pct": 23.8,
+   "programas_mejor_que_L0": 8,
+   "programas_peor_que_L0": 1
+  },
+  "2": {
+   "media": 45.3,
+   "mediana": 29.0,
+   "reparados_en": {
+    "5": 2.33,
+    "10": 4.53,
+    "25": 8.17,
+    "50": 12.63,
+    "100": 15.7,
+    "200": 17.57
+   },
+   "parche_final": {
+    "identico": 51.5,
+    "sobreajustado": 14.6,
+    "equivalente": 33.9
+   },
+   "wilcoxon_vs_L0": {
+    "W": 9.0,
+    "p": 0.0038
+   },
+   "reduccion_vs_L0_pct": 35.5,
+   "programas_mejor_que_L0": 12,
+   "programas_peor_que_L0": 3
+  },
+  "3": {
+   "media": 39.7,
+   "mediana": 28.0,
+   "reparados_en": {
+    "5": 1.6,
+    "10": 3.37,
+    "25": 8.2,
+    "50": 13.53,
+    "100": 16.8,
+    "200": 17.93
+   },
+   "parche_final": {
+    "identico": 50.4,
+    "sobreajustado": 14.6,
+    "equivalente": 35.0
+   },
+   "wilcoxon_vs_L0": {
+    "W": 15.0,
+    "p": 0.001
+   },
+   "reduccion_vs_L0_pct": 43.5,
+   "programas_mejor_que_L0": 13,
+   "programas_peor_que_L0": 5
+  }
+ },
+ "por_programa": [
+  {
+   "programa": "bitcount",
+   "candidatos": 37,
+   "plausibles": 1,
+   "fallan": 9,
+   "pasan": 0,
+   "excepciones": [
+    "TestTimeout"
+   ],
+   "media_por_nivel": [
+    16.9,
+    18.8,
+    20.0,
+    18.5
+   ]
+  },
+  {
+   "programa": "breadth_first_search",
+   "candidatos": 103,
+   "plausibles": 1,
+   "fallan": 1,
+   "pasan": 4,
+   "excepciones": [
+    "IndexError"
+   ],
+   "media_por_nivel": [
+    46.4,
+    6.7,
+    6.7,
+    8.2
+   ]
+  },
+  {
+   "programa": "bucketsort",
+   "candidatos": 108,
+   "plausibles": 1,
+   "fallan": 6,
+   "pasan": 1,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    56.3,
+    56.3,
+    38.1,
+    22.1
+   ]
+  },
+  {
+   "programa": "depth_first_search",
+   "candidatos": 62,
+   "plausibles": 1,
+   "fallan": 1,
+   "pasan": 4,
+   "excepciones": [
+    "RecursionError"
+   ],
+   "media_por_nivel": [
+    28.5,
+    19.4,
+    37.5,
+    30.2
+   ]
+  },
+  {
+   "programa": "detect_cycle",
+   "candidatos": 46,
+   "plausibles": 1,
+   "fallan": 1,
+   "pasan": 5,
+   "excepciones": [
+    "AttributeError"
+   ],
+   "media_por_nivel": [
+    26.4,
+    9,
+    9,
+    11.7
+   ]
+  },
+  {
+   "programa": "find_first_in_sorted",
+   "candidatos": 222,
+   "plausibles": 4,
+   "fallan": 3,
+   "pasan": 4,
+   "excepciones": [
+    "IndexError",
+    "TestTimeout"
+   ],
+   "media_por_nivel": [
+    112.6,
+    4.2,
+    66.1,
+    33.5
+   ]
+  },
+  {
+   "programa": "find_in_sorted",
+   "candidatos": 175,
+   "plausibles": 3,
+   "fallan": 2,
+   "pasan": 5,
+   "excepciones": [
+    "RecursionError"
+   ],
+   "media_por_nivel": [
+    43.4,
+    26.7,
+    26.7,
+    32
+   ]
+  },
+  {
+   "programa": "gcd",
+   "candidatos": 36,
+   "plausibles": 1,
+   "fallan": 5,
+   "pasan": 1,
+   "excepciones": [
+    "RecursionError"
+   ],
+   "media_por_nivel": [
+    20.6,
+    19.3,
+    19.3,
+    25.8
+   ]
+  },
+  {
+   "programa": "get_factors",
+   "candidatos": 94,
+   "plausibles": 2,
+   "fallan": 10,
+   "pasan": 1,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    46.3,
+    46.3,
+    7.5,
+    24.3
+   ]
+  },
+  {
+   "programa": "hanoi",
+   "candidatos": 188,
+   "plausibles": 1,
+   "fallan": 7,
+   "pasan": 1,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    101.7,
+    101.7,
+    89.7,
+    51.8
+   ]
+  },
+  {
+   "programa": "knapsack",
+   "candidatos": 320,
+   "plausibles": 3,
+   "fallan": 6,
+   "pasan": 3,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    154.3,
+    154.3,
+    154.3,
+    82.0
+   ]
+  },
+  {
+   "programa": "levenshtein",
+   "candidatos": 140,
+   "plausibles": 4,
+   "fallan": 5,
+   "pasan": 1,
+   "excepciones": [
+    "AssertionError",
+    "TestTimeout"
+   ],
+   "media_por_nivel": [
+    60,
+    60,
+    66.2,
+    36.4
+   ]
+  },
+  {
+   "programa": "minimum_spanning_tree",
+   "candidatos": 176,
+   "plausibles": 1,
+   "fallan": 3,
+   "pasan": 0,
+   "excepciones": [
+    "RuntimeError"
+   ],
+   "media_por_nivel": [
+    76.0,
+    43.2,
+    43.2,
+    37.4
+   ]
+  },
+  {
+   "programa": "next_palindrome",
+   "candidatos": 254,
+   "plausibles": 1,
+   "fallan": 1,
+   "pasan": 4,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    144.7,
+    144.7,
+    27.4,
+    153.7
+   ]
+  },
+  {
+   "programa": "next_permutation",
+   "candidatos": 230,
+   "plausibles": 3,
+   "fallan": 8,
+   "pasan": 0,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    109.0,
+    109.0,
+    59.9,
+    42.5
+   ]
+  },
+  {
+   "programa": "pascal",
+   "candidatos": 263,
+   "plausibles": 1,
+   "fallan": 4,
+   "pasan": 1,
+   "excepciones": [
+    "AssertionError",
+    "IndexError"
+   ],
+   "media_por_nivel": [
+    128.3,
+    50.8,
+    50.8,
+    22.8
+   ]
+  },
+  {
+   "programa": "quicksort",
+   "candidatos": 118,
+   "plausibles": 6,
+   "fallan": 1,
+   "pasan": 12,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    31.4,
+    31.4,
+    31.4,
+    38.5
+   ]
+  },
+  {
+   "programa": "rpn_eval",
+   "candidatos": 177,
+   "plausibles": 2,
+   "fallan": 3,
+   "pasan": 3,
+   "excepciones": [
+    "AssertionError"
+   ],
+   "media_por_nivel": [
+    61.1,
+    61.1,
+    61.1,
+    43.0
+   ]
+  }
+ ]
+}

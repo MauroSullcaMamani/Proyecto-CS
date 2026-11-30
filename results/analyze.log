@@ -1,0 +1,146 @@
+{
+ "n_bugs": 40,
+ "n_seeds_blind": 20,
+ "configs": {
+  "C0": {
+   "fixed": 14,
+   "fixed_min": 14,
+   "fixed_max": 14,
+   "identical": 8.8,
+   "identical_min": 8,
+   "identical_max": 10,
+   "mean_validations": 49.3,
+   "median_validations": 42.2,
+   "fixed_at": {
+    "5": 1.85,
+    "10": 3.15,
+    "25": 6.25,
+    "50": 9.2,
+    "100": 11.4
+   },
+   "fixed_at_sd": {
+    "5": 1.01,
+    "10": 1.15,
+    "25": 1.48,
+    "50": 1.21,
+    "100": 1.16
+   }
+  },
+  "C1": {
+   "fixed": 14,
+   "identical": 8,
+   "mean_validations": 43.4,
+   "median_validations": 37.0,
+   "fixed_at": {
+    "5": 1,
+    "10": 2,
+    "25": 6,
+    "50": 9,
+    "100": 13
+   }
+  },
+  "C2": {
+   "fixed": 14,
+   "identical": 8,
+   "mean_validations": 38.9,
+   "median_validations": 21.0,
+   "fixed_at": {
+    "5": 1,
+    "10": 3,
+    "25": 8,
+    "50": 8,
+    "100": 13
+   }
+  },
+  "C3": {
+   "fixed": 14,
+   "identical": 8,
+   "mean_validations": 38.6,
+   "median_validations": 21.0,
+   "fixed_at": {
+    "5": 2,
+    "10": 3,
+    "25": 8,
+    "50": 8,
+    "100": 13
+   }
+  },
+  "C4": {
+   "fixed": 14,
+   "identical": 8,
+   "mean_validations": 38.6,
+   "median_validations": 21.0,
+   "fixed_at": {
+    "5": 2,
+    "10": 3,
+    "25": 8,
+    "50": 8,
+    "100": 13
+   }
+  }
+ },
+ "common_fixed": 14,
+ "mean_validations_common": {
+  "C0": 49.3,
+  "C1": 43.4,
+  "C2": 38.9,
+  "C3": 38.6
+ },
+ "median_validations_common": {
+  "C0": 42.2,
+  "C1": 37.0,
+  "C2": 21.0,
+  "C3": 21.0
+ },
+ "c3_beats_blind_on": 10,
+ "localization": {
+  "n": 36,
+  "n_insert_only": 4,
+  "traza_error": {
+   "top1": 1,
+   "top3": 7,
+   "top5": 22,
+   "mean_rank": 5.58
+  },
+  "cobertura": {
+   "top1": 8,
+   "top3": 18,
+   "top5": 29,
+   "mean_rank": 3.58
+  },
+  "orden_fuente": {
+   "top1": 0,
+   "top3": 9,
+   "top5": 23,
+   "mean_rank": 5.53
+  },
+  "azar": {
+   "mean_rank": 4.44,
+   "top1": 5.3,
+   "top3": 16.0,
+   "top5": 25.8
+  }
+ },
+ "dominant_failure_type": {
+  "Timeout": 3,
+  "IndexError": 3,
+  "AssertionError": 27,
+  "RecursionError": 4,
+  "AttributeError": 1,
+  "RuntimeError": 1,
+  "ValueError": 1
+ },
+ "space": {
+  "mean_candidates": 101.2,
+  "min_candidates": 17,
+  "max_candidates": 294,
+  "total_candidates": 4050,
+  "mean_loc": 9.9,
+  "total_tests": 278,
+  "executions_single": 0,
+  "executions_total": 0,
+  "seconds_single": 8,
+  "seconds_depth2": 4
+ }
+}
+figuras en /home/claude/tdaa-framework/figures

@@ -1,0 +1,895 @@
+{
+ "name": "knapsack",
+ "loc": 13,
+ "candidates": 320,
+ "operators": [
+  "AOD",
+  "AOR",
+  "ARG",
+  "CRP",
+  "NEG",
+  "OBO",
+  "ROR",
+  "SCR",
+  "SDL",
+  "SVR"
+ ],
+ "baseline": {
+  "failing": 6,
+  "passing": 3,
+  "timeouts": 0,
+  "exc": [
+   "AssertionError"
+  ]
+ },
+ "plausible": [
+  {
+   "cid": 166,
+   "line": 12,
+   "operator": "ROR",
+   "edit": "Lt -> LtE",
+   "identical": false,
+   "source": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight <= j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n'\\nKnapsack\\nknapsack\\n\\nYou have a knapsack that can hold a maximum weight. You are given a selection of items, each with a weight and a value. You may\\nchoose to take or leave each item, but you must choose items whose total weight does not exceed the capacity of your knapsack.\\n\\nInput:\\n    capacity: Max weight the knapsack can hold, an int\\n    items: The items to choose from, a list of (weight, value) pairs\\n\\nOutput:\\n    The maximum total value of any combination of items that the knapsack can hold\\n\\nExample:\\n    >>> knapsack(100, [(60, 10), (50, 8), (20, 4), (20, 4), (8, 3), (3, 2)])\\n    19\\n'\n"
+  },
+  {
+   "cid": 178,
+   "line": 12,
+   "operator": "OBO",
+   "edit": "expresi\u00f3n - 1",
+   "identical": false,
+   "source": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight - 1 < j:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n'\\nKnapsack\\nknapsack\\n\\nYou have a knapsack that can hold a maximum weight. You are given a selection of items, each with a weight and a value. You may\\nchoose to take or leave each item, but you must choose items whose total weight does not exceed the capacity of your knapsack.\\n\\nInput:\\n    capacity: Max weight the knapsack can hold, an int\\n    items: The items to choose from, a list of (weight, value) pairs\\n\\nOutput:\\n    The maximum total value of any combination of items that the knapsack can hold\\n\\nExample:\\n    >>> knapsack(100, [(60, 10), (50, 8), (20, 4), (20, 4), (8, 3), (3, 2)])\\n    19\\n'\n"
+  },
+  {
+   "cid": 185,
+   "line": 12,
+   "operator": "OBO",
+   "edit": "expresi\u00f3n + 1",
+   "identical": false,
+   "source": "def knapsack(capacity, items):\n    from collections import defaultdict\n    memo = defaultdict(int)\n    for i in range(1, len(items) + 1):\n        weight, value = items[i - 1]\n        for j in range(1, capacity + 1):\n            memo[i, j] = memo[i - 1, j]\n            if weight < j + 1:\n                memo[i, j] = max(memo[i, j], value + memo[i - 1, j - weight])\n    return memo[len(items), capacity]\n'\\nKnapsack\\nknapsack\\n\\nYou have a knapsack that can hold a maximum weight. You are given a selection of items, each with a weight and a value. You may\\nchoose to take or leave each item, but you must choose items whose total weight does not exceed the capacity of your knapsack.\\n\\nInput:\\n    capacity: Max weight the knapsack can hold, an int\\n    items: The items to choose from, a list of (weight, value) pairs\\n\\nOutput:\\n    The maximum total value of any combination of items that the knapsack can hold\\n\\nExample:\\n    >>> knapsack(100, [(60, 10), (50, 8), (20, 4), (20, 4), (8, 3), (3, 2)])\\n    19\\n'\n"
+  }
+ ],
+ "runs": [
+  {
+   "level": 0,
+   "seed": 0,
+   "fixed": true,
+   "validations": 32,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 1,
+   "fixed": true,
+   "validations": 133,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 2,
+   "fixed": true,
+   "validations": 229,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 3,
+   "fixed": true,
+   "validations": 229,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 4,
+   "fixed": true,
+   "validations": 227,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 5,
+   "fixed": true,
+   "validations": 300,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 6,
+   "fixed": true,
+   "validations": 212,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 7,
+   "fixed": true,
+   "validations": 25,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 8,
+   "fixed": true,
+   "validations": 61,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 9,
+   "fixed": true,
+   "validations": 220,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 10,
+   "fixed": true,
+   "validations": 56,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 11,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 12,
+   "fixed": true,
+   "validations": 171,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 13,
+   "fixed": true,
+   "validations": 293,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 14,
+   "fixed": true,
+   "validations": 284,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 15,
+   "fixed": true,
+   "validations": 124,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 16,
+   "fixed": true,
+   "validations": 113,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 17,
+   "fixed": true,
+   "validations": 214,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 18,
+   "fixed": true,
+   "validations": 176,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 19,
+   "fixed": true,
+   "validations": 67,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 20,
+   "fixed": true,
+   "validations": 80,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 21,
+   "fixed": true,
+   "validations": 28,
+   "cid": 185
+  },
+  {
+   "level": 0,
+   "seed": 22,
+   "fixed": true,
+   "validations": 228,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 23,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 24,
+   "fixed": true,
+   "validations": 196,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 25,
+   "fixed": true,
+   "validations": 4,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 26,
+   "fixed": true,
+   "validations": 299,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 27,
+   "fixed": true,
+   "validations": 177,
+   "cid": 178
+  },
+  {
+   "level": 0,
+   "seed": 28,
+   "fixed": true,
+   "validations": 241,
+   "cid": 166
+  },
+  {
+   "level": 0,
+   "seed": 29,
+   "fixed": true,
+   "validations": 203,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 0,
+   "fixed": true,
+   "validations": 32,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 1,
+   "fixed": true,
+   "validations": 133,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 2,
+   "fixed": true,
+   "validations": 229,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 3,
+   "fixed": true,
+   "validations": 229,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 4,
+   "fixed": true,
+   "validations": 227,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 5,
+   "fixed": true,
+   "validations": 300,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 6,
+   "fixed": true,
+   "validations": 212,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 7,
+   "fixed": true,
+   "validations": 25,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 8,
+   "fixed": true,
+   "validations": 61,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 9,
+   "fixed": true,
+   "validations": 220,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 10,
+   "fixed": true,
+   "validations": 56,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 11,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 12,
+   "fixed": true,
+   "validations": 171,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 13,
+   "fixed": true,
+   "validations": 293,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 14,
+   "fixed": true,
+   "validations": 284,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 15,
+   "fixed": true,
+   "validations": 124,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 16,
+   "fixed": true,
+   "validations": 113,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 17,
+   "fixed": true,
+   "validations": 214,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 18,
+   "fixed": true,
+   "validations": 176,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 19,
+   "fixed": true,
+   "validations": 67,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 20,
+   "fixed": true,
+   "validations": 80,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 21,
+   "fixed": true,
+   "validations": 28,
+   "cid": 185
+  },
+  {
+   "level": 1,
+   "seed": 22,
+   "fixed": true,
+   "validations": 228,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 23,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 24,
+   "fixed": true,
+   "validations": 196,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 25,
+   "fixed": true,
+   "validations": 4,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 26,
+   "fixed": true,
+   "validations": 299,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 27,
+   "fixed": true,
+   "validations": 177,
+   "cid": 178
+  },
+  {
+   "level": 1,
+   "seed": 28,
+   "fixed": true,
+   "validations": 241,
+   "cid": 166
+  },
+  {
+   "level": 1,
+   "seed": 29,
+   "fixed": true,
+   "validations": 203,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 0,
+   "fixed": true,
+   "validations": 32,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 1,
+   "fixed": true,
+   "validations": 133,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 2,
+   "fixed": true,
+   "validations": 229,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 3,
+   "fixed": true,
+   "validations": 229,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 4,
+   "fixed": true,
+   "validations": 227,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 5,
+   "fixed": true,
+   "validations": 300,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 6,
+   "fixed": true,
+   "validations": 212,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 7,
+   "fixed": true,
+   "validations": 25,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 8,
+   "fixed": true,
+   "validations": 61,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 9,
+   "fixed": true,
+   "validations": 220,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 10,
+   "fixed": true,
+   "validations": 56,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 11,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 12,
+   "fixed": true,
+   "validations": 171,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 13,
+   "fixed": true,
+   "validations": 293,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 14,
+   "fixed": true,
+   "validations": 284,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 15,
+   "fixed": true,
+   "validations": 124,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 16,
+   "fixed": true,
+   "validations": 113,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 17,
+   "fixed": true,
+   "validations": 214,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 18,
+   "fixed": true,
+   "validations": 176,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 19,
+   "fixed": true,
+   "validations": 67,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 20,
+   "fixed": true,
+   "validations": 80,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 21,
+   "fixed": true,
+   "validations": 28,
+   "cid": 185
+  },
+  {
+   "level": 2,
+   "seed": 22,
+   "fixed": true,
+   "validations": 228,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 23,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 24,
+   "fixed": true,
+   "validations": 196,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 25,
+   "fixed": true,
+   "validations": 4,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 26,
+   "fixed": true,
+   "validations": 299,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 27,
+   "fixed": true,
+   "validations": 177,
+   "cid": 178
+  },
+  {
+   "level": 2,
+   "seed": 28,
+   "fixed": true,
+   "validations": 241,
+   "cid": 166
+  },
+  {
+   "level": 2,
+   "seed": 29,
+   "fixed": true,
+   "validations": 203,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 0,
+   "fixed": true,
+   "validations": 16,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 1,
+   "fixed": true,
+   "validations": 91,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 2,
+   "fixed": true,
+   "validations": 59,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 3,
+   "fixed": true,
+   "validations": 72,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 4,
+   "fixed": true,
+   "validations": 139,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 5,
+   "fixed": true,
+   "validations": 98,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 6,
+   "fixed": true,
+   "validations": 42,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 7,
+   "fixed": true,
+   "validations": 18,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 8,
+   "fixed": true,
+   "validations": 24,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 9,
+   "fixed": true,
+   "validations": 85,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 10,
+   "fixed": true,
+   "validations": 39,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 11,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 12,
+   "fixed": true,
+   "validations": 59,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 13,
+   "fixed": true,
+   "validations": 284,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 14,
+   "fixed": true,
+   "validations": 99,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 15,
+   "fixed": true,
+   "validations": 106,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 16,
+   "fixed": true,
+   "validations": 149,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 17,
+   "fixed": true,
+   "validations": 54,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 18,
+   "fixed": true,
+   "validations": 61,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 19,
+   "fixed": true,
+   "validations": 41,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 20,
+   "fixed": true,
+   "validations": 149,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 21,
+   "fixed": true,
+   "validations": 139,
+   "cid": 185
+  },
+  {
+   "level": 3,
+   "seed": 22,
+   "fixed": true,
+   "validations": 262,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 23,
+   "fixed": true,
+   "validations": 3,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 24,
+   "fixed": true,
+   "validations": 107,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 25,
+   "fixed": true,
+   "validations": 4,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 26,
+   "fixed": true,
+   "validations": 67,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 27,
+   "fixed": true,
+   "validations": 36,
+   "cid": 178
+  },
+  {
+   "level": 3,
+   "seed": 28,
+   "fixed": true,
+   "validations": 73,
+   "cid": 166
+  },
+  {
+   "level": 3,
+   "seed": 29,
+   "fixed": true,
+   "validations": 80,
+   "cid": 178
+  }
+ ],
+ "sandbox_runs": 323,
+ "seconds": 102.4
+}

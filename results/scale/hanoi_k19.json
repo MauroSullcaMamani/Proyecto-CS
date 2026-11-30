@@ -1,0 +1,40 @@
+{
+ "bug": "hanoi",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1770,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 78,
+   "patch_desc": "L6 VAR: helper -> end"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L6 VAR: helper -> end"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L6 VAR: helper -> end"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 7,
+ "executions": 621,
+ "seconds": 213.5
+}

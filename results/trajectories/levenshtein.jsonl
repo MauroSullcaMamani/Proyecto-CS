@@ -1,0 +1,20 @@
+{"step": "observe", "depth": 1, "passed": 1, "failing": 5, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 4, "op": "CMP", "desc": "Eq -> Lt", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 4, "op": "CMP", "desc": "Eq -> LtE", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 4, "op": "CMP", "desc": "Eq -> Gt", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 4, "op": "CMP", "desc": "Eq -> GtE", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 4, "op": "CMP", "desc": "Eq -> NotEq", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 4, "op": "CONST", "desc": "0 -> 1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 4, "op": "CONST", "desc": "0 -> -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 4, "op": "CONST", "desc": "0 -> 1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 4, "op": "CONST", "desc": "0 -> -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 4, "op": "BOOL", "desc": "negar condicion", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 4, "op": "VAR", "desc": "source -> target", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 4, "op": "VAR", "desc": "target -> source", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 4, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 14, "line": 5, "op": "OFFBY1", "desc": "slice lower +1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 15, "line": 5, "op": "OFFBY1", "desc": "slice lower -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 16, "line": 5, "op": "OFFBY1", "desc": "slice lower +1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 17, "line": 5, "op": "OFFBY1", "desc": "slice lower -1", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 18, "line": 5, "op": "CONST", "desc": "1 -> 2", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 19, "line": 5, "op": "CONST", "desc": "1 -> 0", "passed": 6, "accepted": true}

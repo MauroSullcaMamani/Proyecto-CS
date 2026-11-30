@@ -1,0 +1,200 @@
+{
+ "bug": "bitcount",
+ "loc": 6,
+ "n_lines": 5,
+ "n_candidates": 26,
+ "configs": {
+  "C1_traza_error": {
+   "fixed": true,
+   "validations": 9,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bitcount(n):\n    count = 0\n    while n:\n        n &= n - 1\n        count += 1\n    return count\n"
+  },
+  "C2_cobertura": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bitcount(n):\n    count = 0\n    while n:\n        n &= n - 1\n        count += 1\n    return count\n"
+  },
+  "C3_completo": {
+   "fixed": true,
+   "validations": 4,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bitcount(n):\n    count = 0\n    while n:\n        n &= n - 1\n        count += 1\n    return count\n"
+  },
+  "C0_ciego": [
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 15,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 17,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 11,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 18,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 15,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 10,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 11,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 3,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 10,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 18,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 4,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 12,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 18,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 6,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 12,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   },
+   {
+    "fixed": true,
+    "validations": 14,
+    "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+    "depth": 1,
+    "identical_to_reference": true
+   }
+  ],
+  "C4_iterativo": {
+   "fixed": true,
+   "validations": 4,
+   "patch_desc": "L4 ARITH: BitXor -> BitAnd",
+   "depth": 1,
+   "identical_to_reference": true,
+   "patch": "def bitcount(n):\n    count = 0\n    while n:\n        n &= n - 1\n        count += 1\n    return count\n"
+  }
+ },
+ "n_tests": 9,
+ "initial_failing": 9,
+ "failure_types": {
+  "Timeout": 9
+ },
+ "seconds_single_edit_space": 0.02,
+ "seconds_depth2": 0.01,
+ "executions_single": 0,
+ "executions_total": 0,
+ "faulty_lines": [
+  4
+ ],
+ "insert_points": [],
+ "rank": {
+  "traza_error": 3,
+  "cobertura": 2,
+  "orden_fuente": 3
+ }
+}

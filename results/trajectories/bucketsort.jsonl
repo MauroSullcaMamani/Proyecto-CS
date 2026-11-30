@@ -1,0 +1,72 @@
+{"step": "observe", "depth": 1, "passed": 1, "failing": 6, "error": null}
+{"step": "validate", "depth": 1, "n": 1, "line": 4, "op": "OFFBY1", "desc": "index +1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 2, "line": 4, "op": "OFFBY1", "desc": "index -1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 3, "line": 4, "op": "CONST", "desc": "1 -> 2", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 4, "line": 4, "op": "CONST", "desc": "1 -> 0", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 5, "line": 4, "op": "ARITH", "desc": "Add -> Sub", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 6, "line": 4, "op": "ARITH", "desc": "Add -> Mult", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 7, "line": 4, "op": "ARITH", "desc": "Add -> FloorDiv", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 8, "line": 4, "op": "ARITH", "desc": "Add -> Div", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 9, "line": 4, "op": "ARITH", "desc": "Add -> Mod", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 10, "line": 4, "op": "VAR", "desc": "counts -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 11, "line": 4, "op": "VAR", "desc": "counts -> k", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 12, "line": 4, "op": "VAR", "desc": "counts -> x", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 13, "line": 4, "op": "VAR", "desc": "counts -> sorted_arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 14, "line": 4, "op": "VAR", "desc": "counts -> i", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 15, "line": 4, "op": "VAR", "desc": "counts -> count", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 16, "line": 4, "op": "VAR", "desc": "x -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 17, "line": 4, "op": "VAR", "desc": "x -> k", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 18, "line": 4, "op": "VAR", "desc": "x -> counts", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 19, "line": 4, "op": "VAR", "desc": "x -> sorted_arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 20, "line": 4, "op": "VAR", "desc": "x -> i", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 21, "line": 4, "op": "VAR", "desc": "x -> count", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 22, "line": 4, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 23, "line": 7, "op": "ARITH", "desc": "Mult -> Add", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 24, "line": 7, "op": "ARITH", "desc": "Mult -> Sub", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 25, "line": 7, "op": "ARITH", "desc": "Mult -> FloorDiv", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 26, "line": 7, "op": "ARITH", "desc": "Mult -> Div", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 27, "line": 7, "op": "ARITH", "desc": "Mult -> Mod", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 28, "line": 7, "op": "CALLSWAP", "desc": "extend -> append", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 29, "line": 7, "op": "VAR", "desc": "sorted_arr -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 30, "line": 7, "op": "VAR", "desc": "sorted_arr -> k", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 31, "line": 7, "op": "VAR", "desc": "sorted_arr -> counts", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 32, "line": 7, "op": "VAR", "desc": "sorted_arr -> x", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 33, "line": 7, "op": "VAR", "desc": "sorted_arr -> i", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 34, "line": 7, "op": "VAR", "desc": "sorted_arr -> count", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 35, "line": 7, "op": "VAR", "desc": "count -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 36, "line": 7, "op": "VAR", "desc": "count -> k", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 37, "line": 7, "op": "VAR", "desc": "count -> counts", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 38, "line": 7, "op": "VAR", "desc": "count -> x", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 39, "line": 7, "op": "VAR", "desc": "count -> sorted_arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 40, "line": 7, "op": "VAR", "desc": "count -> i", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 41, "line": 7, "op": "VAR", "desc": "i -> arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 42, "line": 7, "op": "VAR", "desc": "i -> k", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 43, "line": 7, "op": "VAR", "desc": "i -> counts", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 44, "line": 7, "op": "VAR", "desc": "i -> x", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 45, "line": 7, "op": "VAR", "desc": "i -> sorted_arr", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 46, "line": 7, "op": "VAR", "desc": "i -> count", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 47, "line": 7, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 48, "line": 2, "op": "CONST", "desc": "0 -> 1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 49, "line": 2, "op": "CONST", "desc": "0 -> -1", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 50, "line": 2, "op": "ARITH", "desc": "Mult -> Add", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 51, "line": 2, "op": "ARITH", "desc": "Mult -> Sub", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 52, "line": 2, "op": "ARITH", "desc": "Mult -> FloorDiv", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 53, "line": 2, "op": "ARITH", "desc": "Mult -> Div", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 54, "line": 2, "op": "ARITH", "desc": "Mult -> Mod", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 55, "line": 2, "op": "VAR", "desc": "k -> arr", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 56, "line": 2, "op": "VAR", "desc": "k -> counts", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 57, "line": 2, "op": "VAR", "desc": "k -> x", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 58, "line": 2, "op": "VAR", "desc": "k -> sorted_arr", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 59, "line": 2, "op": "VAR", "desc": "k -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 60, "line": 2, "op": "VAR", "desc": "k -> count", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 61, "line": 2, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 62, "line": 3, "op": "VAR", "desc": "arr -> k", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 63, "line": 3, "op": "VAR", "desc": "arr -> counts", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 64, "line": 3, "op": "VAR", "desc": "arr -> x", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 65, "line": 3, "op": "VAR", "desc": "arr -> sorted_arr", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 66, "line": 3, "op": "VAR", "desc": "arr -> i", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 67, "line": 3, "op": "VAR", "desc": "arr -> count", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 68, "line": 3, "op": "DEL", "desc": "borrar sentencia", "passed": 1, "accepted": false}
+{"step": "validate", "depth": 1, "n": 69, "line": 5, "op": "DEL", "desc": "borrar sentencia", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 70, "line": 6, "op": "VAR", "desc": "arr -> k", "passed": 0, "accepted": false}
+{"step": "validate", "depth": 1, "n": 71, "line": 6, "op": "VAR", "desc": "arr -> counts", "passed": 7, "accepted": true}

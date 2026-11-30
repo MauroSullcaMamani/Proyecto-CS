@@ -1,0 +1,40 @@
+{
+ "bug": "levenshtein",
+ "k": 19,
+ "loc": 199,
+ "n_candidates": 1777,
+ "configs": {
+  "C1": {
+   "fixed": true,
+   "validations": 41,
+   "patch_desc": "L5 CONST: 1 -> 0"
+  },
+  "C2": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L5 CONST: 1 -> 0"
+  },
+  "C3": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L5 CONST: 1 -> 0"
+  },
+  "C0": [
+   {
+    "fixed": true,
+    "validations": 180
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "initial_failing": 5,
+ "executions": 608,
+ "seconds": 620.1
+}
