@@ -1,0 +1,15 @@
+bucketsort             helpers=12 loc=142 cand=1634 fallan=6/7 C3=False/200 C0=[(False, 200), (False, 200), (False, 200)] 270s
+depth_first_search     helpers=13 loc=155 cand=1701 fallan=1/5 C3=True/2 C0=[(False, 200), (False, 200), (False, 200)] 314s
+bitcount               helpers=12 loc=142 cand=1660 fallan=9/9 C3=True/4 C0=[(False, 200), (False, 200), (False, 200)] 908s
+gcd                    helpers=12 loc=142 cand=1658 fallan=5/6 C3=True/6 C0=[(False, 200), (False, 200), (False, 200)] 423s
+find_first_in_sorted   helpers=12 loc=142 cand=1648 fallan=3/7 C3=True/70 C0=[(False, 200), (False, 200), (False, 200)] 863s
+hanoi                  helpers=12 loc=142 cand=1656 fallan=7/8 C3=True/64 C0=[(False, 200), (False, 200), (False, 200)] 344s
+knapsack               helpers=12 loc=142 cand=1636 fallan=6/10 C3=False/200 C0=[(False, 200), (False, 200), (False, 200)] 310s
+minimum_spanning_tree  helpers=12 loc=142 cand=1633 fallan=3/3 C3=True/13 C0=[(False, 200), (False, 200), (False, 200)] 210s
+next_permutation       helpers=12 loc=142 cand=1652 fallan=8/8 C3=False/200 C0=[(False, 200), (True, 28), (False, 200)] 224s
+levenshtein            helpers=12 loc=142 cand=1669 fallan=5/7 C3=True/19 C0=[(False, 200), (False, 200), (False, 200)] 527s
+pascal                 helpers=12 loc=142 cand=1653 fallan=4/5 C3=True/53 C0=[(True, 111), (False, 200), (False, 200)] 215s
+quicksort              helpers=12 loc=142 cand=1650 fallan=1/13 C3=False/200 C0=[(False, 200), (False, 200), (False, 200)] 263s
+rpn_eval               helpers=12 loc=142 cand=1662 fallan=3/6 C3=False/200 C0=[(False, 200), (False, 200), (False, 200)] 239s
+sieve                  helpers=12 loc=142 cand=1660 fallan=5/6 C3=True/14 C0=[(False, 200), (False, 200), (False, 200)] 212s
+listo

@@ -1,0 +1,551 @@
+{
+ "n_incorrect": 45,
+ "detected": 41,
+ "false_positives": 0,
+ "n_correct": 19,
+ "missed": [
+  [
+   "knapsack",
+   103
+  ],
+  [
+   "knapsack",
+   104
+  ],
+  [
+   "knapsack",
+   135
+  ],
+  [
+   "knapsack",
+   229
+  ]
+ ],
+ "detected_within_10": 40,
+ "coverage": {
+  "bitcount": {
+   "covered": 5,
+   "lines": 5,
+   "reference_passes_properties": true
+  },
+  "bucketsort": {
+   "covered": 7,
+   "lines": 7,
+   "reference_passes_properties": true
+  },
+  "depth_first_search": {
+   "covered": 8,
+   "lines": 8,
+   "reference_passes_properties": true
+  },
+  "find_first_in_sorted": {
+   "covered": 10,
+   "lines": 10,
+   "reference_passes_properties": true
+  },
+  "gcd": {
+   "covered": 3,
+   "lines": 3,
+   "reference_passes_properties": true
+  },
+  "hanoi": {
+   "covered": 7,
+   "lines": 7,
+   "reference_passes_properties": true
+  },
+  "knapsack": {
+   "covered": 8,
+   "lines": 8,
+   "reference_passes_properties": true
+  },
+  "levenshtein": {
+   "covered": 5,
+   "lines": 5,
+   "reference_passes_properties": true
+  },
+  "minimum_spanning_tree": {
+   "covered": 10,
+   "lines": 10,
+   "reference_passes_properties": true
+  },
+  "next_permutation": {
+   "covered": 8,
+   "lines": 8,
+   "reference_passes_properties": true
+  },
+  "pascal": {
+   "covered": 9,
+   "lines": 9,
+   "reference_passes_properties": true
+  },
+  "quicksort": {
+   "covered": 6,
+   "lines": 6,
+   "reference_passes_properties": true
+  },
+  "rpn_eval": {
+   "covered": 9,
+   "lines": 9,
+   "reference_passes_properties": true
+  },
+  "sieve": {
+   "covered": 5,
+   "lines": 5,
+   "reference_passes_properties": true
+  }
+ },
+ "coverage_total": [
+  100,
+  100
+ ],
+ "rows": [
+  {
+   "bug": "bitcount",
+   "index": 6,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "bitcount",
+   "index": 17,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "bitcount",
+   "index": 18,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "bitcount",
+   "index": 25,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "bucketsort",
+   "index": 22,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "bucketsort",
+   "index": 39,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 4,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 6,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 19,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 21,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 24,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 26,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "depth_first_search",
+   "index": 31,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 5
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 2,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 3,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 6,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 7,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 8,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 9,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 10,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 19,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 27,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 38,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 132,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 134,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "find_first_in_sorted",
+   "index": 135,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "gcd",
+   "index": 0,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "gcd",
+   "index": 4,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "gcd",
+   "index": 5,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "gcd",
+   "index": 6,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "gcd",
+   "index": 11,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "hanoi",
+   "index": 65,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "knapsack",
+   "index": 44,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 1
+  },
+  {
+   "bug": "knapsack",
+   "index": 52,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "knapsack",
+   "index": 101,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "knapsack",
+   "index": 103,
+   "truth_equivalent": false,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "knapsack",
+   "index": 104,
+   "truth_equivalent": false,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "knapsack",
+   "index": 135,
+   "truth_equivalent": false,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "knapsack",
+   "index": 183,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 24
+  },
+  {
+   "bug": "knapsack",
+   "index": 229,
+   "truth_equivalent": false,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "levenshtein",
+   "index": 28,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "levenshtein",
+   "index": 29,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "levenshtein",
+   "index": 30,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "levenshtein",
+   "index": 46,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 31,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 38,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 75,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 148,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 149,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "minimum_spanning_tree",
+   "index": 160,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 2
+  },
+  {
+   "bug": "next_permutation",
+   "index": 39,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "next_permutation",
+   "index": 67,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "next_permutation",
+   "index": 68,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "next_permutation",
+   "index": 70,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 3
+  },
+  {
+   "bug": "pascal",
+   "index": 25,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "pascal",
+   "index": 26,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "pascal",
+   "index": 36,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "pascal",
+   "index": 37,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "quicksort",
+   "index": 43,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "quicksort",
+   "index": 52,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "rpn_eval",
+   "index": 9,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "rpn_eval",
+   "index": 50,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  },
+  {
+   "bug": "sieve",
+   "index": 7,
+   "truth_equivalent": false,
+   "flagged": true,
+   "first_index": 0
+  },
+  {
+   "bug": "sieve",
+   "index": 19,
+   "truth_equivalent": true,
+   "flagged": false,
+   "first_index": null
+  }
+ ]
+}

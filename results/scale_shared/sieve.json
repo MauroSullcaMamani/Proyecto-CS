@@ -1,0 +1,31 @@
+{
+ "bug": "sieve",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1660,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 14,
+   "patch_desc": "L140 CALLSWAP: any -> all"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 5,
+ "base_tests": 6,
+ "executions": 541,
+ "seconds": 211.8
+}

@@ -80,6 +80,7 @@ class OracleResult:
     kinds: dict = field(default_factory=dict)   # tipo de divergencia -> veces
     error: Optional[str] = None
     truncated: bool = False           # se corto tras varios tiempos limite
+    first_index: Optional[int] = None # posicion (0-based) de la primera entrada en la que difieren
 
     @property
     def equivalent(self) -> bool:
@@ -102,7 +103,7 @@ def _child(candidate, reference, func, inputs, timeout, extra_path, wfd, max_tim
             res.error = "el parche no carga: %s" % type(e).__name__
             cand = None
         if cand is not None:
-            for args in inputs:
+            for pos, args in enumerate(inputs):
                 rk, rv = _call(ref, args, timeout)
                 if rk == "timeout":
                     continue                       # entrada demasiado grande para la referencia
@@ -116,6 +117,8 @@ def _child(candidate, reference, func, inputs, timeout, extra_path, wfd, max_tim
                     if ck == "timeout" and res.kinds["tiempo limite"] >= max_timeouts:
                         res.truncated = True               # el parche no termina: no hace falta seguir
                         break
+                    if res.first_index is None:
+                        res.first_index = pos
                     if res.counterexample is None:
                         res.counterexample = ("entrada=%s esperado=%s obtenido=%s" % (
                             _short(args), _short(rv if rk == "ok" else rk + ":" + str(rv)),

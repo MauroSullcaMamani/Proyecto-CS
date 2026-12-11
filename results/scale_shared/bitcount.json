@@ -1,0 +1,31 @@
+{
+ "bug": "bitcount",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1660,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 4,
+   "patch_desc": "L140 ARITH: BitXor -> BitAnd"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 9,
+ "base_tests": 9,
+ "executions": 570,
+ "seconds": 908.2
+}

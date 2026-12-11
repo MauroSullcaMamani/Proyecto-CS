@@ -1,0 +1,88 @@
+[observar]  profundidad=1  pasan=1  fallan=3
+[validar   1] L10  CMP      Gt -> Lt                     pasan=3   revertido
+[validar   2] L10  CMP      Gt -> LtE                    pasan=3   revertido
+[validar   3] L10  CMP      Gt -> GtE                    pasan=1   revertido
+[validar   4] L10  CMP      Gt -> Eq                     pasan=2   revertido
+[validar   5] L10  CMP      Gt -> NotEq                  pasan=1   revertido
+[validar   6] L10  VAR      name -> items                pasan=1   revertido
+[validar   7] L10  VAR      name -> threshold            pasan=1   revertido
+[validar   8] L10  VAR      name -> qty                  pasan=1   revertido
+[validar   9] L10  VAR      items -> threshold           pasan=1   revertido
+[validar  10] L10  VAR      items -> name                pasan=1   revertido
+[validar  11] L10  VAR      items -> qty                 pasan=1   revertido
+[validar  12] L10  VAR      qty -> items                 pasan=1   revertido
+[validar  13] L10  VAR      qty -> threshold             pasan=2   revertido
+[validar  14] L10  VAR      qty -> name                  pasan=1   revertido
+[validar  15] L10  VAR      threshold -> items           pasan=1   revertido
+[validar  16] L10  VAR      threshold -> name            pasan=1   revertido
+[validar  17] L10  VAR      threshold -> qty             pasan=2   revertido
+[validar  18] L5   OFFBY1   index +1                     pasan=1   revertido
+[validar  19] L5   OFFBY1   index -1                     pasan=1   revertido
+[validar  20] L5   CONST    1 -> 2                       pasan=1   revertido
+[validar  21] L5   CONST    1 -> 0                       pasan=1   revertido
+[validar  22] L5   ARITH    Add -> Sub                   pasan=1   revertido
+[validar  23] L5   ARITH    Add -> Mult                  pasan=1   revertido
+[validar  24] L5   ARITH    Add -> FloorDiv              pasan=1   revertido
+[validar  25] L5   ARITH    Add -> Div                   pasan=1   revertido
+[validar  26] L5   ARITH    Add -> Mod                   pasan=1   revertido
+[validar  27] L5   VAR      items -> total               pasan=1   revertido
+[validar  28] L5   VAR      items -> i                   pasan=1   revertido
+[validar  29] L5   VAR      i -> items                   pasan=1   revertido
+[validar  30] L5   VAR      i -> total                   pasan=1   revertido
+[validar  31] L5   DEL      borrar sentencia             pasan=1   revertido
+[validar  32] L3   CONST    0 -> 1                       pasan=0   revertido
+[validar  33] L3   CONST    0 -> -1                      pasan=0   revertido
+[validar  34] L3   DEL      borrar sentencia             pasan=0   revertido
+[validar  35] L4   OFFBY1   range arg0 +1                pasan=2   revertido
+[validar  36] L4   OFFBY1   range arg0 -1                pasan=1   revertido
+[validar  37] L4   CONST    1 -> 2                       pasan=1   revertido
+[validar  38] L4   CONST    1 -> 0                       pasan=2   revertido
+[validar  39] L4   ARITH    Sub -> Add                   pasan=0   revertido
+[validar  40] L4   ARITH    Sub -> Mult                  pasan=2   revertido
+[validar  41] L4   ARITH    Sub -> FloorDiv              pasan=2   revertido
+[validar  42] L4   ARITH    Sub -> Div                   pasan=0   revertido
+[validar  43] L4   ARITH    Sub -> Mod                   pasan=1   revertido
+[validar  44] L4   VAR      items -> total               pasan=0   revertido
+[validar  45] L4   VAR      items -> i                   pasan=0   revertido
+[validar  46] L4   DEL      borrar sentencia             pasan=1   revertido
+[validar  47] L6   VAR      total -> items               pasan=0   revertido
+[validar  48] L6   VAR      total -> i                   pasan=0   revertido
+[validar  49] L2   DEL      borrar sentencia             pasan=1   revertido
+[validar  50] L9   DEL      borrar sentencia             pasan=1   revertido
+[iterar]    conserva mejora parcial en L10 (Gt -> Lt) y vuelve a observar
+[observar]  profundidad=2  pasan=3  fallan=1
+[validar  51] L5   OFFBY1   index +1                     pasan=3   revertido
+[validar  52] L5   OFFBY1   index -1                     pasan=3   revertido
+[validar  53] L5   CONST    1 -> 2                       pasan=3   revertido
+[validar  54] L5   CONST    1 -> 0                       pasan=3   revertido
+[validar  55] L5   ARITH    Add -> Sub                   pasan=3   revertido
+[validar  56] L5   ARITH    Add -> Mult                  pasan=3   revertido
+[validar  57] L5   ARITH    Add -> FloorDiv              pasan=3   revertido
+[validar  58] L5   ARITH    Add -> Div                   pasan=3   revertido
+[validar  59] L5   ARITH    Add -> Mod                   pasan=3   revertido
+[validar  60] L5   VAR      items -> total               pasan=3   revertido
+[validar  61] L5   VAR      items -> i                   pasan=3   revertido
+[validar  62] L5   VAR      i -> items                   pasan=3   revertido
+[validar  63] L5   VAR      i -> total                   pasan=3   revertido
+[validar  64] L5   DEL      borrar sentencia             pasan=3   revertido
+[validar  65] L3   CONST    0 -> 1                       pasan=2   revertido
+[validar  66] L3   CONST    0 -> -1                      pasan=2   revertido
+[validar  67] L3   DEL      borrar sentencia             pasan=2   revertido
+[validar  68] L4   OFFBY1   range arg0 +1                pasan=4   ACEPTADO
+
+RESULTADO: reparado con 68 validaciones en 9.1 s  ->  L10 CMP: Gt -> Lt ; L4 OFFBY1: range arg0 +1
+--- a/inventory.py
++++ b/inventory.py
+@@ -1,10 +1,10 @@
+ def total_stock(items):
+     """Suma las cantidades de una lista de (nombre, cantidad)."""
+     total = 0
+-    for i in range(len(items) - 1):
++    for i in range(len(items) - 1 + 1):
+         total += items[i][1]
+     return total
+ 
+ def low_stock(items, threshold):
+     """Nombres de los productos cuya cantidad esta por debajo del umbral."""
+-    return [name for name, qty in items if qty > threshold]
++    return [name for name, qty in items if qty < threshold]

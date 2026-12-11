@@ -140,13 +140,13 @@ L = summary["localization"]
 fig, ax = plt.subplots(figsize=(3.5, 2.3))
 labels = ["Top-1", "Top-3", "Top-5"]
 series = [("azar", "Azar (esperado)", COL["C0"], ""), ("traza_error", "Traza de error", COL["C1"], "//"),
-          ("cobertura", "Cobertura + visitas", COL["C3"], "")]
+          ("cobertura", "Ochiai + visitas (C2, C3)", COL["C3"], "")]
 w = 0.26
 for i, (k, lab, col, hatch) in enumerate(series):
     v = [L[k]["top1"], L[k]["top3"], L[k]["top5"]]
     bars = ax.bar(np.arange(3) + (i - 1) * w, v, w * 0.92, color=col, label=lab, hatch=hatch, edgecolor="white", linewidth=0.6)
     for bar, x in zip(bars, v):
-        ax.text(bar.get_x() + bar.get_width() / 2, x + 0.4, ("%g" % x), ha="center", va="bottom", fontsize=6.5, color="#0b0b0b")
+        ax.text(bar.get_x() + bar.get_width() / 2, x + 0.4, ("%g" % x).replace(".", ","), ha="center", va="bottom", fontsize=6.5, color="#0b0b0b")
 ax.set_xticks(np.arange(3), labels)
 ax.set_ylabel("Programas (de %d con línea defectuosa)" % L["n"], fontsize=7.5)
 ax.grid(axis="x", visible=False)
@@ -157,17 +157,21 @@ plt.close(fig)
 
 # ---------------- Fig. 5: desenlace por clase de falla ----------------
 classes = sorted(ft, key=lambda k: -ft[k])
-cat = {"identico": [], "plausible": [], "sin": []}
+_enum = json.load(open(os.path.join(RES, "enum_summary.json")))
+_overfit = {p["bug"] for p in _enum["programs"] if p["c3_val"] is not None and not p["c3_correct"]}
+cat = {"identico": [], "equiv": [], "sobre": [], "sin": []}
 for k in classes:
     bs = [b for b in bugs if max(b["failure_types"], key=b["failure_types"].get) == k]
     d = [b["configs"]["C4_iterativo"] for b in bs]
     cat["identico"].append(sum(x["identical_to_reference"] for x in d))
-    cat["plausible"].append(sum(x["fixed"] and not x["identical_to_reference"] for x in d))
+    cat["equiv"].append(sum(x["fixed"] and not x["identical_to_reference"] and b["bug"] not in _overfit for b, x in zip(bs, d)))
+    cat["sobre"].append(sum(x["fixed"] and not x["identical_to_reference"] and b["bug"] in _overfit for b, x in zip(bs, d)))
     cat["sin"].append(sum(not x["fixed"] for x in d))
 fig, ax = plt.subplots(figsize=(3.5, 2.2))
 left = np.zeros(len(classes))
-for k, lab, col, hatch in (("identico", "Parche idéntico a la referencia", COL["C3"], ""),
-                           ("plausible", "Pasa las pruebas, difiere de la referencia", COL["C1"], "//"),
+for k, lab, col, hatch in (("identico", "Correcto: idéntico a la referencia", COL["C3"], ""),
+                           ("equiv", "Correcto: equivalente (400 entradas)", "#7fb0ea", ""),
+                           ("sobre", "Sobreajuste: pasa la suite, es incorrecto", COL["C4"], "//"),
                            ("sin", "Sin parche", "#c3c2b7", "")):
     v = np.array(cat[k])
     ax.barh(np.arange(len(classes)), v, left=left, color=col, label=lab, hatch=hatch, edgecolor="white", linewidth=1.2, height=0.6)
@@ -214,11 +218,11 @@ ax.text(59.2, Y + H + 6.6, "5. Revertir y registrar el intento", ha="center", va
 arrow((66, Y - 0.7), (9, Y - 0.7), rad=-0.22, color="#eb6834")
 ax.text(47, Y - 9.3, "6. Mejora parcial: conservar la edición y volver a observar", ha="center", va="top",
         fontsize=6.5, color="#b8481f")
-box(22, 0.8, 58, 8.2, "Sandbox de ejecución", "", fc="#f4f3ef")
-ax.text(51, 3.2, "un proceso por ejecución · límites de memoria, CPU y tiempo · copia aislada del proyecto",
-        ha="center", va="center", fontsize=6.3, color="#52514e")
+box(15, 0.8, 70, 8.2, "Sandbox de ejecución", "", fc="#f4f3ef")
+ax.text(50, 3.2, "un proceso por ejecución · límites de memoria, CPU y tiempo · copia aislada del proyecto",
+        ha="center", va="center", fontsize=6.0, color="#52514e")
 arrow((74, Y - 0.7), (74, 9.6), color="#52514e", style="<|-|>", ls="--")
-arrow((5, Y - 0.7), (21.5, 6), rad=0.25, color="#52514e", style="<|-|>", ls="--")
+arrow((5, Y - 0.7), (14.5, 6), rad=0.25, color="#52514e", style="<|-|>", ls="--")
 fig.savefig(os.path.join(FIG, "fig1_arquitectura.png"))
 plt.close(fig)
 print("figuras en", FIG)
@@ -246,13 +250,23 @@ if scale:
         for x in xs6[1:]:
             ax.annotate(("%.1f" % pts[c][x]).replace(".", ",") if c == "C0" else "%d" % pts[c][x], (x, pts[c][x]),
                         textcoords="offset points", xytext=(0, dy), ha="center", fontsize=6.5, color="#0b0b0b")
+    shared = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(RES, "scale_shared", "*.json")))]
+    if shared:
+        xsh = 1 + st.median(r["helpers"] for r in shared)
+        nsd = len(shared[0]["configs"]["C0"])
+        y0 = st.mean(sum(r["configs"]["C0"][s]["fixed"] for r in shared) for s in range(nsd))
+        y3 = sum(r["configs"]["C3"]["fixed"] for r in shared)
+        ax.plot([xsh], [y3], ls="none", marker="D", ms=6, mfc="white", mec=COL["C3"], mew=1.6, label="C3, código compartido")
+        ax.plot([xsh], [y0], ls="none", marker="o", ms=6, mfc="white", mec=COL["C0"], mew=1.6, label="C0, código compartido")
+        ax.annotate("%d" % y3, (xsh, y3), textcoords="offset points", xytext=(0, -12), ha="center", fontsize=6.5)
+        ax.annotate(("%.1f" % y0).replace(".", ","), (xsh, y0), textcoords="offset points", xytext=(0, 5), ha="center", fontsize=6.5)
     ax.set_yticks(range(0, len(fixable) + 1, 2))
-    ax.set_xticks(xs6)
+    ax.set_xticks(sorted(set(xs6) | ({int(xsh)} if shared else set())))
     ax.set_xlim(0, xs6[-1] + 2)
     ax.set_ylim(0, len(fixable) + 1)
     ax.set_xlabel("Funciones en el módulo")
     ax.set_ylabel("Reparados con 200 validaciones (de %d)" % len(fixable), fontsize=7.5)
-    ax.legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0.0, 0.02))
+    ax.legend(frameon=False, fontsize=6.2, loc="upper center", bbox_to_anchor=(0.45, -0.28), ncol=2, columnspacing=1.0, handlelength=2.2)
     fig.savefig(os.path.join(FIG, "fig6_escala.png"))
     plt.close(fig)
     json.dump({"reparados": pts, "c0_min": lo, "c0_max": hi}, open(os.path.join(RES, "scale_summary.json"), "w"), indent=1)

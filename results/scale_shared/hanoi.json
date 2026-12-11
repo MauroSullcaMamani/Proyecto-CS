@@ -1,0 +1,31 @@
+{
+ "bug": "hanoi",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1656,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 64,
+   "patch_desc": "L140 VAR: helper -> end"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 7,
+ "base_tests": 8,
+ "executions": 534,
+ "seconds": 344.1
+}

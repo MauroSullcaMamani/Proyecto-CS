@@ -1,0 +1,31 @@
+{
+ "bug": "depth_first_search",
+ "helpers": 13,
+ "loc": 155,
+ "n_candidates": 1701,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 2,
+   "patch_desc": "L154 VAR: nextnode -> goalnode"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 1,
+ "base_tests": 5,
+ "executions": 564,
+ "seconds": 314.5
+}

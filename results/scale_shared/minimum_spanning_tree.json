@@ -1,0 +1,31 @@
+{
+ "bug": "minimum_spanning_tree",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1633,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 13,
+   "patch_desc": "L140 VAR: v -> u"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 3,
+ "base_tests": 3,
+ "executions": 516,
+ "seconds": 209.9
+}

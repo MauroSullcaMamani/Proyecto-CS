@@ -1,0 +1,31 @@
+{
+ "bug": "rpn_eval",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1662,
+ "configs": {
+  "C3": {
+   "fixed": false,
+   "validations": 200,
+   "patch_desc": null
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 3,
+ "base_tests": 6,
+ "executions": 645,
+ "seconds": 239.1
+}

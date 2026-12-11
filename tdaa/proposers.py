@@ -50,10 +50,14 @@ class MutationProposer:
     localization: str = "coverage"     # none | traceback | coverage
     operator_guidance: bool = True
     seed: int = 0
+    tiebreak: str = "source"           # source: orden del archivo | random: azar con `seed`
 
     def propose(self, obs: Observation) -> Iterator[Candidate]:
         lines = statement_lines(obs.source)
         cands = generate_candidates(obs.source)
+        if self.tiebreak == "random" and self.localization != "none":
+            lines = list(lines)
+            random.Random(self.seed).shuffle(lines)    # rank_lines es estable: el azar decide los empates
         if self.localization == "none":
             order = list(lines)
             random.Random(self.seed).shuffle(order)

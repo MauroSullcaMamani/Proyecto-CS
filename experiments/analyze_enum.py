@@ -119,9 +119,26 @@ for b in bugs:
         name, n_t, len(cands), row["plausible"], row["plausible_correct"], row["c3_val"], row["c3_correct"],
         row["c3o_val"], row["c3o_oracle_calls"]), flush=True)
 
+def boot(num, den=None, reps=5000, seed=11):
+    """IC 95 % por bootstrap sobre programas: media(num)/media(den) o media(num)."""
+    rnd = random.Random(seed); n = len(num); vals = []
+    for _ in range(reps):
+        idx = [rnd.randrange(n) for _ in range(n)]
+        a = st.mean(num[i] for i in idx)
+        if den is not None:
+            b = st.mean(den[i] for i in idx)
+            if b == 0:
+                continue
+            a = a / b
+        vals.append(a)
+    vals.sort()
+    return [round(vals[int(0.025 * len(vals))], 3), round(vals[int(0.975 * len(vals)) - 1], 3)]
+
+
 for f in FRACS:
     d = per_frac[f]
     summary["by_fraction"][str(f)] = {
+        "wrong_given_accepted_ci": boot(d["wrong"], d["accepted"]), "top1_ci": boot(d["top1"]),
         "accepted_rate": round(st.mean(d["accepted"]), 3),            # probabilidad media de aceptar algun parche
         "wrong_rate": round(st.mean(d["wrong"]), 3),                  # probabilidad media de aceptar uno incorrecto
         "wrong_given_accepted": round(st.mean(d["wrong"]) / st.mean(d["accepted"]), 3),
@@ -145,25 +162,29 @@ xs = list(range(len(FRACS)))
 B = summary["by_fraction"]
 fig, ax = plt.subplots(figsize=(3.5, 2.4))
 wr = [100 * B[str(f)]["wrong_given_accepted"] for f in FRACS]
+lo = [100 * B[str(f)]["wrong_given_accepted_ci"][0] for f in FRACS]; hi = [100 * B[str(f)]["wrong_given_accepted_ci"][1] for f in FRACS]
+ax.fill_between(xs, lo, hi, color=COL["C4"], alpha=0.15, lw=0)
 ax.plot(xs, wr, color=COL["C4"], marker="o", lw=1.8, ms=5)
 for x, y in zip(xs, wr):
-    ax.annotate(("%.1f" % y).replace(".", ","), (x, y), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=7)
+    ax.annotate(("%.1f" % y).replace(".", ","), (x, y), textcoords="offset points", xytext=(7, 4), ha="left", fontsize=7)
 ax.set_xticks(xs, labels)
 ax.set_xlabel("Pruebas de la suite que ve el agente")
 ax.set_ylabel("Parches aceptados incorrectos (%)", fontsize=8)
-ax.set_ylim(0, max(wr) * 1.25 + 1)
+ax.set_ylim(0, max(hi) * 1.1 + 1)
 fig.savefig(os.path.join(FIG, "fig7_sobreajuste.png"))
 plt.close(fig)
 
 fig, ax = plt.subplots(figsize=(3.5, 2.4))
 t1 = [100 * B[str(f)]["top1"] for f in FRACS]
+lo1 = [100 * B[str(f)]["top1_ci"][0] for f in FRACS]; hi1 = [100 * B[str(f)]["top1_ci"][1] for f in FRACS]
+ax.fill_between(xs, lo1, hi1, color=COL["C3"], alpha=0.15, lw=0)
 ax.plot(xs, t1, color=COL["C3"], marker="D", lw=1.8, ms=5)
 for x, y in zip(xs, t1):
-    ax.annotate(("%.1f" % y).replace(".", ","), (x, y), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=7)
+    ax.annotate(("%.1f" % y).replace(".", ","), (x, y), textcoords="offset points", xytext=(7, 4), ha="left", fontsize=7)
 ax.set_xticks(xs, labels)
 ax.set_xlabel("Pruebas de la suite que ve el agente")
 ax.set_ylabel("Línea defectuosa en 1.er lugar (%)", fontsize=8)
-ax.set_ylim(0, max(t1) * 1.25 + 1)
+ax.set_ylim(0, max(hi1) * 1.1 + 1)
 fig.savefig(os.path.join(FIG, "fig8_localizacion_suite.png"))
 plt.close(fig)
-print("figuras listas")
+print("figuras listas (banda sombreada = IC 95 % bootstrap sobre programas)")

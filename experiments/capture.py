@@ -4,6 +4,7 @@ Uso: python experiments/capture.py SALIDA.png "titulo" -- comando args...
 La imagen muestra exactamente el texto que el comando escribio; si es larga se
 recorta por el medio y se indica cuantas lineas se omitieron.
 """
+import os
 import subprocess
 import sys
 
@@ -32,27 +33,32 @@ font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
 bold = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", 22)
 cw, lh, pad, bar = font.getlength("M"), 30, 26, 44
 width = int(max(len(l) for l in lines) * cw) + 2 * pad
-img = Image.new("RGB", (width, bar + lh * len(lines) + 2 * pad), "#1a1a19")
+LIGHT = os.environ.get("THEME") == "light"
+C = ({"bg": "#FFFFFF", "bar": "#E5EFF5", "title": "#4A5568", "text": "#1B2A3A", "cmd": "#00629B", "ok": "#1A7F59",
+      "obs": "#8A5A00", "add": "#1A7F59", "del": "#B4471B", "dim": "#8A8A85"} if LIGHT else
+     {"bg": "#1a1a19", "bar": "#383835", "title": "#c3c2b7", "text": "#f0efec", "cmd": "#9ec5f4", "ok": "#6fd3a7",
+      "obs": "#f2c14e", "add": "#6fd3a7", "del": "#f08a8a", "dim": "#8a897f"})
+img = Image.new("RGB", (width, bar + lh * len(lines) + 2 * pad), C["bg"])
 d = ImageDraw.Draw(img)
-d.rectangle([0, 0, width, bar], fill="#383835")
+d.rectangle([0, 0, width, bar], fill=C["bar"])
 for i, c in enumerate(("#e66767", "#eda100", "#1baf7a")):
     d.ellipse([18 + i * 30, 13, 36 + i * 30, 31], fill=c)
-d.text((width / 2, bar / 2), title, font=font, fill="#c3c2b7", anchor="mm")
+d.text((width / 2, bar / 2), title, font=font, fill=C["title"], anchor="mm")
 for i, l in enumerate(lines):
-    color = "#f0efec"
+    color = C["text"]
     f = font
     if l.startswith("$ "):
-        color, f = "#9ec5f4", bold
+        color, f = C["cmd"], bold
     elif "ACEPTADO" in l or l.startswith("RESULTADO") or " passed" in l:
-        color, f = "#6fd3a7", bold
+        color, f = C["ok"], bold
     elif l.startswith("[observar]") or l.startswith("[iterar]"):
-        color = "#f2c14e"
+        color = C["obs"]
     elif l.startswith("+") and not l.startswith("+++"):
-        color = "#6fd3a7"
+        color = C["add"]
     elif l.startswith("-") and not l.startswith("---"):
-        color = "#f08a8a"
+        color = C["del"]
     elif "omitidas" in l:
-        color = "#8a897f"
+        color = C["dim"]
     d.text((pad, bar + pad + i * lh), l, font=f, fill=color)
 img.save(out)
 print(out, img.size, "lineas:", len(lines))

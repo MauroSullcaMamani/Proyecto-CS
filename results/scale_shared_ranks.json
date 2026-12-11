@@ -1,0 +1,93 @@
+{
+ "bitcount": {
+  "rank": 2,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 100
+ },
+ "bucketsort": {
+  "rank": 100,
+  "lines": 106,
+  "faulty_score": 0.926,
+  "top_score": 1.0,
+  "n_at_or_above": 101
+ },
+ "find_first_in_sorted": {
+  "rank": 3,
+  "lines": 106,
+  "faulty_score": 0.655,
+  "top_score": 0.667,
+  "n_at_or_above": 99
+ },
+ "gcd": {
+  "rank": 1,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 1
+ },
+ "hanoi": {
+  "rank": 3,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 4
+ },
+ "knapsack": {
+  "rank": 99,
+  "lines": 106,
+  "faulty_score": 0.816,
+  "top_score": 0.816,
+  "n_at_or_above": 101
+ },
+ "levenshtein": {
+  "rank": 2,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 3
+ },
+ "minimum_spanning_tree": {
+  "rank": 100,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 100
+ },
+ "next_permutation": {
+  "rank": 97,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 97
+ },
+ "pascal": {
+  "rank": 3,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 6
+ },
+ "quicksort": {
+  "rank": 100,
+  "lines": 106,
+  "faulty_score": 0.277,
+  "top_score": 0.277,
+  "n_at_or_above": 101
+ },
+ "rpn_eval": {
+  "rank": 100,
+  "lines": 106,
+  "faulty_score": 0.707,
+  "top_score": 0.707,
+  "n_at_or_above": 101
+ },
+ "sieve": {
+  "rank": 1,
+  "lines": 106,
+  "faulty_score": 1.0,
+  "top_score": 1.0,
+  "n_at_or_above": 1
+ }
+}

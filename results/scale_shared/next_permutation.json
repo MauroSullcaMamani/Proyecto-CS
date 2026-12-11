@@ -1,0 +1,31 @@
+{
+ "bug": "next_permutation",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1652,
+ "configs": {
+  "C3": {
+   "fixed": false,
+   "validations": 200,
+   "patch_desc": null
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": true,
+    "validations": 28
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 8,
+ "base_tests": 8,
+ "executions": 492,
+ "seconds": 224.3
+}

@@ -1,0 +1,31 @@
+{
+ "bug": "bucketsort",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1634,
+ "configs": {
+  "C3": {
+   "fixed": false,
+   "validations": 200,
+   "patch_desc": null
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 6,
+ "base_tests": 7,
+ "executions": 520,
+ "seconds": 270.5
+}

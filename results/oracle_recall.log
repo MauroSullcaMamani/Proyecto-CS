@@ -1,0 +1,32 @@
+bitcount 4
+bucketsort 2
+depth_first_search 7
+find_first_in_sorted 13
+gcd 5
+hanoi 1
+knapsack 8
+levenshtein 4
+minimum_spanning_tree 6
+next_permutation 4
+pascal 4
+quicksort 2
+rpn_eval 2
+sieve 2
+{
+ "n_candidates_checked": 64,
+ "n_incorrect": 45,
+ "n_correct": 19,
+ "n_incorrect_plausible_full": 1,
+ "recall_by_inputs": {
+  "1": 0.511,
+  "10": 1.0,
+  "50": 1.0,
+  "100": 1.0,
+  "400": 1.0
+ },
+ "false_positives_on_equivalent": 0,
+ "seconds_per_invocation_median": 0.021,
+ "seconds_per_invocation_p90": 0.125,
+ "seconds_equivalent_median": 0.021,
+ "missed": []
+}

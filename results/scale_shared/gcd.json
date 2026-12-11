@@ -1,0 +1,31 @@
+{
+ "bug": "gcd",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1658,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 6,
+   "patch_desc": "L142 ARGSWAP: intercambiar args 0,1"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 5,
+ "base_tests": 6,
+ "executions": 572,
+ "seconds": 422.6
+}

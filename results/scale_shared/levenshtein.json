@@ -1,0 +1,31 @@
+{
+ "bug": "levenshtein",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1669,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 19,
+   "patch_desc": "L140 CONST: 1 -> 0"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 5,
+ "base_tests": 7,
+ "executions": 587,
+ "seconds": 527.3
+}

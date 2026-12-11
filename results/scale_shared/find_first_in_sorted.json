@@ -1,0 +1,31 @@
+{
+ "bug": "find_first_in_sorted",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1648,
+ "configs": {
+  "C3": {
+   "fixed": true,
+   "validations": 70,
+   "patch_desc": "L134 CMP: LtE -> Lt"
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 3,
+ "base_tests": 7,
+ "executions": 530,
+ "seconds": 863.1
+}

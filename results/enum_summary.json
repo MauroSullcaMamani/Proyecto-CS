@@ -220,6 +220,14 @@
  ],
  "by_fraction": {
   "0.0": {
+   "wrong_given_accepted_ci": [
+    0.042,
+    0.349
+   ],
+   "top1_ci": [
+    0,
+    0.15
+   ],
    "accepted_rate": 1,
    "wrong_rate": 0.172,
    "wrong_given_accepted": 0.172,
@@ -230,6 +238,14 @@
    "n_rank": 13
   },
   "0.25": {
+   "wrong_given_accepted_ci": [
+    0.008,
+    0.251
+   ],
+   "top1_ci": [
+    0,
+    0.146
+   ],
    "accepted_rate": 1,
    "wrong_rate": 0.096,
    "wrong_given_accepted": 0.096,
@@ -240,6 +256,14 @@
    "n_rank": 13
   },
   "0.5": {
+   "wrong_given_accepted_ci": [
+    0.0,
+    0.222
+   ],
+   "top1_ci": [
+    0,
+    0.19
+   ],
    "accepted_rate": 1,
    "wrong_rate": 0.075,
    "wrong_given_accepted": 0.075,
@@ -250,6 +274,14 @@
    "n_rank": 13
   },
   "0.75": {
+   "wrong_given_accepted_ci": [
+    0.0,
+    0.214
+   ],
+   "top1_ci": [
+    0,
+    0.323
+   ],
    "accepted_rate": 1,
    "wrong_rate": 0.071,
    "wrong_given_accepted": 0.071,
@@ -260,6 +292,14 @@
    "n_rank": 13
   },
   "1.0": {
+   "wrong_given_accepted_ci": [
+    0.0,
+    0.214
+   ],
+   "top1_ci": [
+    0,
+    0.385
+   ],
    "accepted_rate": 1,
    "wrong_rate": 0.071,
    "wrong_given_accepted": 0.071,

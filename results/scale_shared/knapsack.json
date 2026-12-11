@@ -1,0 +1,31 @@
+{
+ "bug": "knapsack",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1636,
+ "configs": {
+  "C3": {
+   "fixed": false,
+   "validations": 200,
+   "patch_desc": null
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 6,
+ "base_tests": 10,
+ "executions": 623,
+ "seconds": 310.1
+}

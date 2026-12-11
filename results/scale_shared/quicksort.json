@@ -1,0 +1,31 @@
+{
+ "bug": "quicksort",
+ "helpers": 12,
+ "loc": 142,
+ "n_candidates": 1650,
+ "configs": {
+  "C3": {
+   "fixed": false,
+   "validations": 200,
+   "patch_desc": null
+  },
+  "C0": [
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   },
+   {
+    "fixed": false,
+    "validations": 200
+   }
+  ]
+ },
+ "base_failing": 1,
+ "base_tests": 13,
+ "executions": 593,
+ "seconds": 263.1
+}
